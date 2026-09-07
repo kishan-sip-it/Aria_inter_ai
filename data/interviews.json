@@ -1,0 +1,2423 @@
+{
+  "interviews": {
+    "a1cfb201-e0a4-48e4-a453-51698d49062e": {
+      "id": "a1cfb201-e0a4-48e4-a453-51698d49062e",
+      "role": "Frontend Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "1240e5e9-174c-4bdc-a051-c5faf16654ac",
+          "text": "What is the difference between inline, block, and inline-block elements in CSS?",
+          "order": 1
+        },
+        {
+          "id": "71b282c4-30d9-4daf-a4b3-b0ce19efa29d",
+          "text": "What is useState in React and when do you use it?",
+          "order": 2
+        },
+        {
+          "id": "1748e7cd-bfe9-4fd6-a8c9-72332e831124",
+          "text": "What is the DOM and how does JavaScript interact with it?",
+          "order": 3
+        },
+        {
+          "id": "69a7d2c3-8ce7-4879-bb37-9810db528fbc",
+          "text": "Explain what a component is in React and how props work.",
+          "order": 4
+        },
+        {
+          "id": "d6964819-2920-4982-978c-d6c7a37e1d39",
+          "text": "What are the differences between var, let, and const in JavaScript?",
+          "order": 5
+        },
+        {
+          "id": "9eac3a89-5613-46c7-adb1-205bf32f009c",
+          "text": "What is the box model in CSS? Explain margin, border, padding, and content.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:20:10.066Z",
+      "attemptNumber": 1
+    },
+    "5eba4161-6b3b-4e26-b3a9-48eaac19417d": {
+      "id": "5eba4161-6b3b-4e26-b3a9-48eaac19417d",
+      "role": "Full-Stack Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "7774b6f8-8b5c-4fcb-b18b-03367255b3f0",
+          "text": "What is the difference between HTML, CSS, and JavaScript and how do they work together?",
+          "order": 1
+        },
+        {
+          "id": "f5007cda-2b59-4b6f-9a8d-922e3885c3e0",
+          "text": "What is the difference between client-side and server-side rendering?",
+          "order": 2
+        },
+        {
+          "id": "6a2e7cb8-6097-48ed-94e5-ca8c8baffaad",
+          "text": "Can you explain what a REST API is and how you would use it in a web application?",
+          "order": 3
+        },
+        {
+          "id": "c2c5ce94-902c-4f9b-97b8-8bf083a7a95e",
+          "text": "What is npm/yarn and what role does it play in modern web development?",
+          "order": 4
+        },
+        {
+          "id": "58551af3-b1dc-4519-8ed1-1cf7b2a120b4",
+          "text": "What is version control and why is Git important for developers?",
+          "order": 5
+        },
+        {
+          "id": "6653a206-f410-4583-b9bd-98304d175839",
+          "text": "Explain what CRUD operations are with a practical example.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:22:55.865Z",
+      "attemptNumber": 1
+    },
+    "6f68e317-1b7a-4a40-9c0d-6c5e0e2b9c45": {
+      "id": "6f68e317-1b7a-4a40-9c0d-6c5e0e2b9c45",
+      "role": "AI/ML Engineer",
+      "difficulty": "expert",
+      "status": "active",
+      "questions": [
+        {
+          "id": "17c49825-d3e0-4cf3-ae6a-bcd145a7d7fe",
+          "text": "Describe how you would approach training a multi-modal model from scratch.",
+          "order": 1
+        },
+        {
+          "id": "f5f07946-6f13-4943-a37f-071efd01e07f",
+          "text": "How would you design an A/B testing framework for comparing ML model variants?",
+          "order": 2
+        },
+        {
+          "id": "5c65dc82-1c70-4dec-8009-578eaada08f1",
+          "text": "How would you build a low-latency inference pipeline for a large language model?",
+          "order": 3
+        },
+        {
+          "id": "e1610a88-57dc-4a5b-a492-84e24e359932",
+          "text": "Explain RLHF. How does it work and what are the key challenges in alignment?",
+          "order": 4
+        },
+        {
+          "id": "3c93d62d-7608-4911-aa62-eb1fc9b215a0",
+          "text": "What are the key challenges in deploying ML models to edge devices?",
+          "order": 5
+        },
+        {
+          "id": "c26cd60b-5c76-42f2-8ee5-f31c6ac78522",
+          "text": "Explain quantization, pruning, and distillation. When would you apply each?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:27:55.362Z",
+      "attemptNumber": 1
+    },
+    "6960d6f2-3716-49d3-80f5-d0419aeb516b": {
+      "id": "6960d6f2-3716-49d3-80f5-d0419aeb516b",
+      "role": "Full-Stack Developer",
+      "difficulty": "expert",
+      "status": "active",
+      "questions": [
+        {
+          "id": "93680ce6-6991-4f5e-8f72-0911f5fe7011",
+          "text": "What strategies do you use to debug and optimize a slow PostgreSQL query in production?",
+          "order": 1
+        },
+        {
+          "id": "cfd7dad1-4a0c-49af-9caa-94339d62445e",
+          "text": "How would you design a real-time collaborative editing system like Google Docs at scale?",
+          "order": 2
+        },
+        {
+          "id": "308e6537-9c95-467e-827a-922de39e9668",
+          "text": "Explain the CAP theorem and how it applies to distributed systems you've built.",
+          "order": 3
+        },
+        {
+          "id": "be15c078-4c73-4dc8-9099-fef1213a7f0b",
+          "text": "Explain optimistic UI updates and how you handle rollback on server errors.",
+          "order": 4
+        },
+        {
+          "id": "835e2af3-d94d-4579-a9a2-85944fa5b93c",
+          "text": "How would you design a CI/CD pipeline for a zero-downtime deployment of a full-stack app?",
+          "order": 5
+        },
+        {
+          "id": "8c41c8dd-18e8-4fc9-b21e-0be72d4d06ac",
+          "text": "How do you architect a system to handle 100K concurrent WebSocket connections?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:29:49.308Z",
+      "attemptNumber": 1
+    },
+    "38003341-9717-4b67-92d3-b1345b70119b": {
+      "id": "38003341-9717-4b67-92d3-b1345b70119b",
+      "role": "Full-Stack Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "b035c6d1-618e-4f5a-bd19-aca0757c6dc8",
+          "text": "Explain what CRUD operations are with a practical example.",
+          "order": 1
+        },
+        {
+          "id": "d2f40063-3e4e-4e12-996e-75a774bd265e",
+          "text": "What is the difference between HTML, CSS, and JavaScript and how do they work together?",
+          "order": 2
+        },
+        {
+          "id": "16730b41-8ee3-4a51-bcd4-23eee03234a4",
+          "text": "What is version control and why is Git important for developers?",
+          "order": 3
+        },
+        {
+          "id": "161b6ed8-fc51-484b-9690-b94ff9e96e91",
+          "text": "What is the difference between client-side and server-side rendering?",
+          "order": 4
+        },
+        {
+          "id": "a7fc5c37-4591-44d3-87f3-683045e8c1dc",
+          "text": "Explain the concept of responsive web design. How do you implement it?",
+          "order": 5
+        },
+        {
+          "id": "c9c49ee9-2660-405f-9098-ec5020e4c4f3",
+          "text": "Can you explain what a REST API is and how you would use it in a web application?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:30:07.136Z",
+      "attemptNumber": 1
+    },
+    "23b1f507-2575-4106-9c5f-6e445b100c13": {
+      "id": "23b1f507-2575-4106-9c5f-6e445b100c13",
+      "role": "Full-Stack Developer",
+      "difficulty": "intermediate",
+      "status": "active",
+      "questions": [
+        {
+          "id": "b91e4ff8-1c83-4f73-9be9-6129d9bbad51",
+          "text": "What are database indexes, when should you add them, and what are the tradeoffs?",
+          "order": 1
+        },
+        {
+          "id": "56e3adf5-a441-45eb-ac1a-737d4bb06c3c",
+          "text": "How do you handle state management in a complex React application?",
+          "order": 2
+        },
+        {
+          "id": "daa6d863-4b37-4989-a8fa-9433a3edd930",
+          "text": "Explain JWT authentication. How do you implement it securely in a full-stack app?",
+          "order": 3
+        },
+        {
+          "id": "fb9ea065-eaf6-4327-b971-c60fb22cbd8b",
+          "text": "Describe your approach to API error handling on both the backend and frontend.",
+          "order": 4
+        },
+        {
+          "id": "f7333c00-c669-4b26-b868-18ba9ab713fe",
+          "text": "How does React's virtual DOM work and what performance benefits does it provide?",
+          "order": 5
+        },
+        {
+          "id": "9cdf9e8b-ec12-4940-8ef2-150977c2f3c5",
+          "text": "Explain microservices architecture. What are the challenges compared to a monolith?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:43:30.727Z",
+      "attemptNumber": 1
+    },
+    "845cc630-83d4-451e-8682-879676d804e7": {
+      "id": "845cc630-83d4-451e-8682-879676d804e7",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "a98ace50-7865-4dbd-b659-787f3bec997d",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 1
+        },
+        {
+          "id": "7a12b224-2385-43fe-a0dd-c94c4ce2f00b",
+          "text": "What is the difference between a compiled and an interpreted language?",
+          "order": 2
+        },
+        {
+          "id": "afad9727-56c9-4e2d-9fca-6577dd9e10d8",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 3
+        },
+        {
+          "id": "4562a4c5-e8f4-4ade-ae61-2b2fbb0fad67",
+          "text": "What is object-oriented programming? Explain its four core principles.",
+          "order": 4
+        },
+        {
+          "id": "0884426b-a824-4d86-91a5-0fa6c34f56b3",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 5
+        },
+        {
+          "id": "97ec5769-45dd-4cba-b1af-7c0055c5f889",
+          "text": "What is recursion? Explain it with a simple example.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:43:54.220Z",
+      "attemptNumber": 1
+    },
+    "667bf4f3-c4b7-4b2c-9673-d69e0977db14": {
+      "id": "667bf4f3-c4b7-4b2c-9673-d69e0977db14",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "e5557d1b-c928-4d48-a122-c8e2486b71e3",
+          "text": "What is object-oriented programming? Explain its four core principles.",
+          "order": 1
+        },
+        {
+          "id": "f1e5d81d-deb1-4adc-8fcf-988de5dbd4a2",
+          "text": "What is the difference between a compiled and an interpreted language?",
+          "order": 2
+        },
+        {
+          "id": "fdac7cee-39dd-4c1b-a730-a567cdb4866f",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 3
+        },
+        {
+          "id": "146385bf-3c03-4fcd-8a3b-aedbe42f9e87",
+          "text": "What is recursion? Explain it with a simple example.",
+          "order": 4
+        },
+        {
+          "id": "9dc059c3-5402-426b-a67b-cbea61cc01c8",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 5
+        },
+        {
+          "id": "f94ad6d7-1f96-479b-962b-f1db82dc291b",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:44:06.311Z",
+      "attemptNumber": 1
+    },
+    "3d925036-6425-4e4b-a185-ee2ec425e194": {
+      "id": "3d925036-6425-4e4b-a185-ee2ec425e194",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "30962164-abbd-4efa-87bb-672471e8de06",
+          "text": "What is the difference between a compiled and an interpreted language?",
+          "order": 1
+        },
+        {
+          "id": "42847bb4-286f-4334-aa33-0beb70cd38bd",
+          "text": "What is recursion? Explain it with a simple example.",
+          "order": 2
+        },
+        {
+          "id": "c1cf09fe-ce42-4801-baad-9a2dd381e14c",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 3
+        },
+        {
+          "id": "0e038ea1-7a8a-4f1d-a916-25cbf8272899",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 4
+        },
+        {
+          "id": "4036daa5-53fa-47d9-b8f3-254700c8ce44",
+          "text": "What is the difference between a process and a thread?",
+          "order": 5
+        },
+        {
+          "id": "4024db3d-a408-44fb-9c99-b1ac86f8e4e7",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:44:28.096Z",
+      "attemptNumber": 1
+    },
+    "67d5efca-118f-4a9e-986e-bed669c54615": {
+      "id": "67d5efca-118f-4a9e-986e-bed669c54615",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "006ba26f-da1b-411f-b3e0-dc9668876777",
+          "text": "What is object-oriented programming? Explain its four core principles.",
+          "order": 1
+        },
+        {
+          "id": "8e7ab68f-4781-4d05-9ff6-d41ac103b05e",
+          "text": "Explain what a hash table is and how it handles collisions.",
+          "order": 2
+        },
+        {
+          "id": "ea9d72d3-f662-4795-b86f-f48a0acb9bec",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 3
+        },
+        {
+          "id": "f995779a-fad5-43de-b2ea-2ba2490c0ebd",
+          "text": "What is the difference between a process and a thread?",
+          "order": 4
+        },
+        {
+          "id": "094a4ad3-75cf-4f6f-9fa4-9215f9bc3c9d",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 5
+        },
+        {
+          "id": "8c5fda90-dd90-4645-a5c7-81e80c5333c3",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:45:04.521Z",
+      "attemptNumber": 1
+    },
+    "d75db60f-26d5-47f4-8e54-47590960e7d6": {
+      "id": "d75db60f-26d5-47f4-8e54-47590960e7d6",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "4af039f8-5cb4-4a16-9a26-6acc16f723c8",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 1
+        },
+        {
+          "id": "1b2fbd94-e2cf-4a90-b206-b6de9080ecf6",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 2
+        },
+        {
+          "id": "918d2691-4dc7-41f2-8cbb-37871e454a75",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 3
+        },
+        {
+          "id": "8285db6f-f126-4b85-8be8-cd3ae7de909c",
+          "text": "What is the difference between a process and a thread?",
+          "order": 4
+        },
+        {
+          "id": "0268d213-4e74-4de3-a55e-b41ac8cf4953",
+          "text": "What is recursion? Explain it with a simple example.",
+          "order": 5
+        },
+        {
+          "id": "44ffd557-b5f8-4834-a373-af458ab8b995",
+          "text": "Explain what a hash table is and how it handles collisions.",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:45:36.866Z",
+      "attemptNumber": 1
+    },
+    "a49ac1a4-6e14-4e8b-b9e3-63a6fad43951": {
+      "id": "a49ac1a4-6e14-4e8b-b9e3-63a6fad43951",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "52eb0ad8-bbba-413a-a12d-b8b209ffadef",
+          "text": "What is the difference between a stack and a queue? Give a real-world example of each.",
+          "order": 1
+        },
+        {
+          "id": "90598e3c-c6df-4489-8f8b-3dbd17f5f521",
+          "text": "What is the difference between an array and a linked list?",
+          "order": 2
+        },
+        {
+          "id": "c0864338-5789-43f0-8196-525b0d408698",
+          "text": "Explain what Big O notation is and why it matters when analyzing algorithms.",
+          "order": 3
+        },
+        {
+          "id": "f627569a-24ee-42ce-8ea2-d318a08ae9a3",
+          "text": "Explain what a hash table is and how it handles collisions.",
+          "order": 4
+        },
+        {
+          "id": "83c6dfc6-3213-467d-8b3c-8bf6fdfd06d2",
+          "text": "What is object-oriented programming? Explain its four core principles.",
+          "order": 5
+        },
+        {
+          "id": "04a10852-7cf5-4892-8f71-f7defc61a650",
+          "text": "What is the difference between a compiled and an interpreted language?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:46:00.573Z",
+      "attemptNumber": 1
+    },
+    "7451cb3c-0591-4811-af04-cfcf043d906f": {
+      "id": "7451cb3c-0591-4811-af04-cfcf043d906f",
+      "role": "Full-Stack Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "e83177c6-4b04-4bd7-a543-c8b60bd029ac",
+          "text": "What is the difference between HTML, CSS, and JavaScript and how do they work together?",
+          "order": 1
+        },
+        {
+          "id": "c17ceabf-ab32-439e-b77c-6c04e6059764",
+          "text": "What is version control and why is Git important for developers?",
+          "order": 2
+        },
+        {
+          "id": "9f629e13-1363-4f90-a46e-0b9c1e31539a",
+          "text": "What is npm/yarn and what role does it play in modern web development?",
+          "order": 3
+        },
+        {
+          "id": "a339ebce-29a7-44de-bb8f-c5decf8df0a5",
+          "text": "Explain what CRUD operations are with a practical example.",
+          "order": 4
+        },
+        {
+          "id": "c2266d74-b5c9-4ab5-8bcb-eef7f1b300e1",
+          "text": "What is the difference between client-side and server-side rendering?",
+          "order": 5
+        },
+        {
+          "id": "88deb5ee-3879-4b9e-8c6b-9ee7109f910a",
+          "text": "What is the difference between SQL and NoSQL databases? When would you choose one over the other?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:48:03.250Z",
+      "attemptNumber": 1
+    },
+    "d73334aa-f210-4095-81e4-c66dc28c107d": {
+      "id": "d73334aa-f210-4095-81e4-c66dc28c107d",
+      "role": "Frontend Developer",
+      "difficulty": "intermediate",
+      "status": "active",
+      "questions": [
+        {
+          "id": "b63775a2-09eb-47f9-9c8b-1628eef39c1c",
+          "text": "Explain React's reconciliation algorithm and how keys affect it.",
+          "order": 1
+        },
+        {
+          "id": "65940f22-d405-4b18-8721-b0359a552d2a",
+          "text": "How does the browser's critical rendering path work and how do you optimize it?",
+          "order": 2
+        },
+        {
+          "id": "5b30ab1b-58f3-4e21-afe1-9d1c4ab20006",
+          "text": "What is the difference between useEffect, useMemo, and useCallback? When do you use each?",
+          "order": 3
+        },
+        {
+          "id": "4e361dca-f09c-4e88-a9bd-41b11d4a6021",
+          "text": "How would you implement code splitting in a React application and why is it important?",
+          "order": 4
+        },
+        {
+          "id": "b1107103-26d2-4ded-a79a-28496eadee53",
+          "text": "Explain CSS specificity rules and how to avoid common pitfalls.",
+          "order": 5
+        },
+        {
+          "id": "4ea315fc-53ab-43b8-8f4c-d125b5089ad7",
+          "text": "How do you approach web accessibility (a11y) in your projects?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T08:54:29.699Z",
+      "attemptNumber": 1
+    },
+    "95d2ba19-1b80-40ad-a97b-5e92158e4cec": {
+      "id": "95d2ba19-1b80-40ad-a97b-5e92158e4cec",
+      "role": "Backend Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "a4dd96bc-adc7-4d47-a159-6ade9cf23315",
+          "text": "What is middleware in Express.js? Give an example of when you'd use it.",
+          "order": 1
+        },
+        {
+          "id": "686af455-2f03-418f-9175-7c3ac2666fd6",
+          "text": "Explain what an API is and how JSON is used to communicate data.",
+          "order": 2
+        },
+        {
+          "id": "dec550e8-659b-4b2f-9ed1-27096feecafc",
+          "text": "Explain the difference between synchronous and asynchronous programming in Node.js.",
+          "order": 3
+        },
+        {
+          "id": "d84b6a5d-6fa6-41f6-8775-71c1baefae4b",
+          "text": "What is a database transaction and why is it important?",
+          "order": 4
+        },
+        {
+          "id": "408124be-497c-4a09-b1a4-dbdbbb80206c",
+          "text": "What are environment variables and why should you use them?",
+          "order": 5
+        },
+        {
+          "id": "07a5b1c7-b12b-4cb9-8efb-532eaeefc1e4",
+          "text": "What is a foreign key constraint and why is it useful in relational databases?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T09:16:58.898Z",
+      "attemptNumber": 1
+    },
+    "a4fa50ec-f9be-4b25-aca9-be984ebb5b55": {
+      "id": "a4fa50ec-f9be-4b25-aca9-be984ebb5b55",
+      "role": "Full-Stack Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "b879be37-3ec2-44cc-adcc-cf82f1a064b6",
+          "text": "What is version control and why is Git important for developers?",
+          "order": 1
+        },
+        {
+          "id": "18db3693-5082-4cf3-83f6-199e6bb1dcfe",
+          "text": "What is npm/yarn and what role does it play in modern web development?",
+          "order": 2
+        },
+        {
+          "id": "062e225e-0581-40eb-a095-d9b5bc6b27a3",
+          "text": "Explain what CRUD operations are with a practical example.",
+          "order": 3
+        },
+        {
+          "id": "d7ba99df-cf15-4fea-95da-b6a11fa3bd7b",
+          "text": "What is the difference between client-side and server-side rendering?",
+          "order": 4
+        },
+        {
+          "id": "7d5f4714-7c90-40da-b300-51c6bb09fa77",
+          "text": "What is the difference between HTML, CSS, and JavaScript and how do they work together?",
+          "order": 5
+        },
+        {
+          "id": "4d86450e-d6e7-42e2-8eb5-2864b137d185",
+          "text": "Explain the concept of responsive web design. How do you implement it?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T09:19:39.122Z",
+      "attemptNumber": 1
+    },
+    "bbb8133a-8c66-4756-ba45-7d456eb84a97": {
+      "id": "bbb8133a-8c66-4756-ba45-7d456eb84a97",
+      "role": "Frontend Developer",
+      "difficulty": "beginner",
+      "status": "completed",
+      "questions": [
+        {
+          "id": "468bc286-cbe9-46c8-87c1-d368280cc742",
+          "text": "What is the box model in CSS? Explain margin, border, padding, and content.",
+          "order": 1
+        },
+        {
+          "id": "0434ef24-b37e-450d-8a6c-d89850a1f35f",
+          "text": "What is useState in React and when do you use it?",
+          "order": 2
+        },
+        {
+          "id": "2238e61b-3eaa-42c4-bd9b-65484a72c65f",
+          "text": "What is a CSS flexbox and when would you use it?",
+          "order": 3
+        },
+        {
+          "id": "dca268eb-ccf6-43bf-833f-3e0e7cdc7c61",
+          "text": "What are the differences between var, let, and const in JavaScript?",
+          "order": 4
+        },
+        {
+          "id": "2a5962d1-7061-4bb4-b896-ff9556aeeca3",
+          "text": "Explain what a component is in React and how props work.",
+          "order": 5
+        },
+        {
+          "id": "77b8ead2-013e-42f0-8466-e37e48c5a9d0",
+          "text": "What is the DOM and how does JavaScript interact with it?",
+          "order": 6
+        }
+      ],
+      "answers": [
+        {
+          "questionId": "468bc286-cbe9-46c8-87c1-d368280cc742",
+          "questionText": "What is the box model in CSS? Explain margin, border, padding, and content.",
+          "answerText": "HELLO",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:00:43.751Z",
+          "score": 2,
+          "strengths": [],
+          "weaknesses": [
+            "No answer to the question",
+            "Lack of explanation on CSS concepts"
+          ],
+          "reasoning_summary": "Answer did not address the question; no explanation provided.",
+          "followUps": [
+            {
+              "question": "What is the box model in CSS? Explain margin, border, padding, and content.",
+              "answer": "In CSS, every HTML element is treated as a rectangular box. The CSS Box Model is the foundational layout system that governs how these boxes are sized, spaced, and structured on a webpage. [1] (https://www.geeksforgeeks.org/css/css-box-model/), [2] (https://www.youtube.com/watch?v=KCWFaZJx_Ig), [3] (https://www.codewithharry.com/tutorial/css-box-model), [4] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model)Think of it like a framed painting hanging on a museum wall. The painting itself is the content, the white matting around it is the padding, the wooden frame is the border, and the empty wall space keeping it away from other art pieces is the margin.",
+              "timedOut": false,
+              "score": 6,
+              "strengths": [
+                "Clear analogy and identification of components"
+              ],
+              "weaknesses": [
+                "Missing details on sizing calculations and interactions"
+              ],
+              "reasoning_summary": "The answer correctly identified the four components and used a helpful analogy, but it lacked detail about how each part affects element sizing and spacing (e.g., box-sizing, margin collapse, padding calculation)."
+            }
+          ]
+        },
+        {
+          "questionId": "0434ef24-b37e-450d-8a6c-d89850a1f35f",
+          "questionText": "Can you explain how the 'box-sizing' property changes the way width and height are calculated in the CSS box model?",
+          "answerText": "The box-sizing CSS property fundamentally changes how the total width and height of an element are calculated by shifting where padding and borders are added. By default, the CSS box model adds padding and borders outside the specified width and height, often making elements larger than expected. Changing this property allows you to force the padding and borders inside the defined dimensions instead. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing), [2] (https://www.youtube.com/watch?v=uOjdWSphLKw), [3] (https://www.geeksforgeeks.org/css/css-box-sizing-property/), [4] (https://www.w3schools.com/css/css3_box-sizing.asp)The property has two primary values that dictate this calculation:1. box-sizing: content-box (The Default)Under this default behavior, the width and height properties apply only to the content area of the element. Any padding or borders you add will increase the total rendered size of the element on the screen. [1] (https://www.youtube.com/watch?v=HdZHcFWcAd8&t=11), [2] (https://www.geeksforgeeks.org/css/css-box-sizing-property/), [3] (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing)Formula:\\(\\text{Total\\ Width}=\\text{width}+\\text{left\\ padding}+\\text{right\\ padding}+\\text{left\\ border}+\\text{right\\ border}\\)Example: If you set an element to have a width of 200px, padding of 20px on all sides, and a 5px border:\\(\\text{Total\\ Width}=200\\text{px}+20\\text{px}+20\\text{px}+5\\text{px}+5\\text{px}=250\\text{px}\\) [1] (https://www.youtube.com/watch?v=IGRBjrInYRI&t=18), [2] (https://medium.com/@yuvaraj.io/lesson-10-understanding-the-css-box-model-box-sizing-81c758cc971c), [3] (https://www.w3schools.com/css/css3_box-sizing.asp)2. box-sizing: border-box (The Preferred Choice)When set to border-box, the specified width and height determine the entire visible size of the element. This means the content area automatically shrinks to absorb any padding or borders you apply. [1] (https://tympanus.net/codrops/css_reference/box-sizing/), [2] (https://www.cssmine.com/ebook/css3-box-sizing), [3] (https://www.youtube.com/watch?v=uOjdWSphLKw)Formula:\\(\\text{Total\\ Width}=\\text{specified\\ width}\\)\\(\\text{Content\\ Width}=\\text{specified\\ width}-(\\text{padding}+\\text{border})\\)Example: If you set an element to have a width of 200px, padding of 20px on all sides, and a 5px border:\\(\\text{Total\\ Width}=200\\text{px}\\)\\(\\text{Content\\ Width}=200\\text{px}-(20\\text{px}+20\\text{px}+5\\text{px}+5\\text{px})=150\\text{px}\\) [1] (https://medium.com/@yuvaraj.io/lesson-10-understanding-the-css-box-model-box-sizing-81c758cc971c), [2] (https://tympanus.net/codrops/css_reference/box-sizing/)Quick Comparison MatrixThe table below outlines how the choice of box-sizing influences calculation behavior:Property ValueWhat width / height setsWhere Padding is AddedWhere Border is AddedImpact on Layoutcontent-box (Default)Content area onlyOutside the widthOutside the widthHarder to calculate; elements expand and break grids easily.border-boxEntire visible boxInside the widthInside the widthHighly predictable; great for fluid layouts and percentages.As noted by GeeksforGeeks, using border-box “makes element sizing more predictable and simplifies layout design.”Because it removes the mental math of subtracting borders and paddings, most modern websites apply it globally using the universal selector: [1] (https://www.cssmine.com/ebook/css3-box-sizing), [2] (https://www.youtube.com/watch?v=uOjdWSphLKw)css*, *::before, *::after {\n  box-sizing: border-box;\n}\nUse code with caution.✅ Summary of Sizing BehaviorThe box-sizing property determines whether an element's declared width and height represent just its inner content (content-box) or its final visible footprint (border-box) including padding and borders. [1] (https://mimo.org/glossary/css/box-sizing), [2] (https://www.geeksforgeeks.org/css/css-box-sizing-property/)If you are trying to implement a specific layout, I can show you how to apply border-box globally or help you calculate exact pixel dimensions for a grid structure. Which option would you like to explore?",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:04:13.387Z",
+          "score": 9,
+          "strengths": [
+            "Clear, detailed explanation of both values",
+            "Use of formulas and examples",
+            "Practical advice on global application"
+          ],
+          "weaknesses": [
+            "Overly verbose for a brief interview response",
+            "Some redundancy in citations"
+          ],
+          "reasoning_summary": "The answer accurately described the purpose of `box-sizing`, detailed both `content-box` and `border-box` with formulas, examples, and a comparison table. It included practical usage tips and references, demonstrating strong depth and clarity for a beginner-level interview.",
+          "followUps": []
+        },
+        {
+          "questionId": "2238e61b-3eaa-42c4-bd9b-65484a72c65f",
+          "questionText": "What is CSS specificity and how does it affect which styles are applied to an element?",
+          "answerText": "IDK",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:04:45.990Z",
+          "score": 2,
+          "strengths": [],
+          "weaknesses": [
+            "No answer",
+            "Lack of understanding of CSS specificity"
+          ],
+          "reasoning_summary": "Answer did not address the question; candidate admitted lack of knowledge. No explanation provided.",
+          "followUps": [
+            {
+              "question": "What is CSS specificity and how does it affect which styles are applied to an element?",
+              "answer": "CSS specificity is the algorithm browsers use to determine which CSS property value is the most relevant to an HTML element when multiple conflicting rules target it. Think of it as a weighting or scoring system; the CSS declaration with the highest weight wins and gets applied to the element. [1] (https://www.w3schools.com/css/css_specificity.asp), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [3] (https://www.geeksforgeeks.org/css/css-specificity/)🧮 How Specificity is CalculatedThe browser calculates specificity using a three-column value system formatted as (ID, CLASS, TYPE). You count the number of selector components in each category to get the score: [1] (https://web.dev/learn/css/specificity), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Selector CategoryWhat it IncludesScore Value1. IDUnique identifiers like #header, #submit-btn(1, 0, 0)2. CLASSClasses (.nav), attributes ([type=\"text\"]), and pseudo-classes (:hover)(0, 1, 0)3. TYPEHTML elements (div, p) and pseudo-elements (::before)(0, 0, 1)⚠️ Note: The universal selector (*) and inherited styles add zero specificity (0, 0, 0). [1] (https://web.dev/learn/css/specificity), [2] (https://www.geeksforgeeks.org/css/css-specificity/)⚖️ The Hierarchy MatrixColumns are compared from left to right. A higher value in the ID column will always override any value in the CLASS or TYPE columns, no matter how many classes or types you add. [1] (https://www.greatfrontend.com/questions/quiz/what-is-css-selector-specificity-and-how-does-it-work)Here is how different selectors stack up from highest to lowest priority:text[ HIGHEST PRIORITY ]\n  ↳  Inline Styles       (e.g., style=\"color: red;\") -> Bypasses standard selector scoring\n  ↳  ID Selectors         (e.g., #my-id)              -> Score: (1, 0, 0)\n  ↳  Classes & Attributes (e.g., .my-class, [disabled])-> Score: (0, 1, 0)\n  ↳  Elements & Types     (e.g., div, p, span)        -> Score: (0, 0, 1)\n[ LOWEST PRIORITY ]\nUse code with caution.🔍 Practical ExamplesImagine you have a paragraph element in your HTML:html<p id=\"main-text\" class=\"highlight\">Hello World</p>\nUse code with caution.Depending on how you target it in your CSS, the browser resolves conflicts using specificity scores:p { color: red; }Score: (0, 0, 1) (one element)Result: Red (lowest priority) [1] (https://www.youtube.com/watch?v=dHwu_r8Ouq8&t=48)p.highlight { color: blue; }Score: (0, 1, 1) (one class, one element)Result: Blue (beats the single element) [1] (https://mimo.org/glossary/css/specificity)#main-text { color: green; }Score: (1, 0, 0) (one ID)Result: Green (wins completely because IDs override classes and elements) [1] (https://www.geeksforgeeks.org/css/css-specificity/), [2] (https://mimo.org/glossary/css/specificity), [3] (https://www.greatfrontend.com/questions/quiz/what-is-css-selector-specificity-and-how-does-it-work)⚡ Direct Overrides: Inline Styles and !importantThere are two major exceptions that alter standard stylesheet specificity behavior:Inline Styles: Writing CSS directly inside HTML (style=\"color: purple;\") takes precedence over any normal selector rule found in your external stylesheet.The !important Flag: If declarations from the same origin and cascade layer conflict and one property value has the !important flag set, the important declaration is applied no matter the specificity. It breaks the normal cascade hierarchy and should be used sparingly",
+              "timedOut": false,
+              "score": 9,
+              "strengths": [
+                "Clear definition of specificity and scoring system",
+                "Detailed examples and hierarchy chart",
+                "Mentioned inline styles and !important"
+              ],
+              "weaknesses": [
+                "A bit verbose; could be more concise for interview pace"
+              ],
+              "reasoning_summary": "The answer accurately described the specificity algorithm, provided clear scoring, examples, and noted special cases like inline styles and !important. The explanation was comprehensive and suitable for a beginner interview. Slight verbosity but overall strong."
+            }
+          ]
+        },
+        {
+          "questionId": "dca268eb-ccf6-43bf-833f-3e0e7cdc7c61",
+          "questionText": "What are the differences between var, let, and const in JavaScript?",
+          "answerText": "The CSS cascade is the core algorithm browsers use to resolve conflicting style declarations for an HTML element. When multiple CSS rules target the same property on the same element, the cascade evaluates them through a strict, sequential hierarchy. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction), [2] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [3] (https://www.vedantu.com/computer-science/cascading-order)The browser filters all matching declarations and sorts them by checking factors in a precise order. The first factor that finds a clear \"winner\" determines the final style; subsequent factors are completely ignored. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction)The Waterfall of the CSS CascadeThe cascade evaluates rules according to this exact order of operations:[ All Matching Declarations ]\n              │\n              ▼\n   1. Origin & Importance  ──( Tie? )──► [ 2. Cascade Layers ]\n                                                    │\n                                                 ( Tie? )\n                                                    │\n                                                    ▼\n   [ 4. Source Order ] ◄──( Tie? )─── [ 3. Specificity ]\n              │\n              ▼\n    [ Winning Style Applied ]\n1. Origin and ImportanceThe highest-weighted factor in the cascade combines where the CSS came from (origin) and how critical it is (importance, such as using !important). [1] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)There are three primary Origins: [1] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544), [2] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36)User Agent (Browser Defaults): The basic styles built into the browser (e.g., making links blue and <h1> text large).User Styles: Custom settings or extensions managed by the site visitor (e.g., custom font size overrides for accessibility).Author Styles: The styles written by you, the web developer. [1] (https://web.dev/learn/css/the-cascade), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544), [3] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36)The order of specificity of these origins, from least specific, to most specific is as follows: User agent base styles... Local user styles... Authored CSS... Authored ! important... Local user styles ! important... User agent ! important. -- [web.dev].When you factor in !important, the hierarchy changes drastically because important declarations reverse the normal precedence to protect accessibility and user control: [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)PrecedenceOrigin & Importance LevelDescription1 (Highest)User Agent !importantBrowser-enforced system overrides.2User !importantUser-configured requirements (e.g., high-contrast text).3Author !importantDeveloper overrides meant to force a style.4Author (Normal)Your regular CSS files, <style> tags, and inline styles.5User (Normal)Standard preferences set by a browser user.6 (Lowest)User Agent (Normal)Default browser styles.2. Cascade Layers (@layer)If declarations share the exact same origin and importance, the browser looks at Cascade Layers. Introduced to let developers manage architecture without relying heavily on specificity hacks, @layer rules sort styles based on when layers are declared. [1] (https://www.lullabot.com/articles/introduction-css-cascade-layers), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)For Normal styles: Later-defined layers beat earlier layers, and unlayered styles always override layered styles.For !important styles: The logic reverses—an important style inside an earlier layer will override an important style in a later layer or an unlayered important style. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)3. SpecificityIf conflicting rules are still tied (meaning they come from the exact same origin, importance level, and cascade layer), the browser calculates Specificity. Specificity is a weight calculated entirely from the structure of the CSS selector. [1] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Think of it as a four-part score (Inline, ID, Class, Type): [1] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4)Inline Styles (1,0,0,0): Applied directly to the HTML tag via the style=\"...\" attribute.IDs (0,1,0,0): Selectors targeting an element by its ID (e.g., #header).Classes, Attributes, and Pseudo-classes (0,0,1,0): Selectors like .button, [type=\"text\"], or :hover.Elements (Types) and Pseudo-elements (0,0,0,1): Standard HTML tags like div, p, h1, or ::before. [1] (https://www.linkedin.com/pulse/basics-advanced-concepts-css-cascade-hardeep-kaur-gill-ssvwe), [2] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [3] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)Note: The universal selector (*), combinators (+, >, ~), and the pseudo-class :not() add zero points to specificity.Because these scores operate in rigid columns, no number of classes can ever outweigh a single ID. For example, a selector with one ID (0,1,0,0) beats a selector with twelve classes (0,0,12,0). [1] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)4. Source OrderIf the origin, importance, cascade layers, and specificity scores are all perfectly identical, the browser falls back on the simplest rule of all: Source Order. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)When conflicting rules have equal specificity, the one that appears last in the CSS will be applied, effectively overwriting previous rules. -- Core CSS Mastery 6.1 Video.Because stylesheets are read from top to bottom, the last declaration written wins. [1] (https://www.youtube.com/watch?v=cPBT86_cLv4), [2] (https://www.youtube.com/watch?v=8dumjipAW7E&t=1)A Real-World ExampleImagine this HTML and CSS:html<button id=\"submit-btn\" class=\"btn primary\">Click Me</button>\nUse code with caution.css/* Rule A */\n.btn { background-color: blue; } \n\n/* Rule B */\n#submit-btn { background-color: red; } \n\n/* Rule C */\nbutton { background-color: green; } \nUse code with caution.Which color gets applied?Origin/Importance: All three are normal author styles (Tie). [1] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)Cascade Layers: None are layered (Tie). [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Specificity:Rule A: One class = (0,0,1,0)Rule B: One ID = (0,1,0,0)Rule C: One element = (0,0,0,1) [1] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)Rule B wins because its ID selector has a much higher specificity weight than the class or element selectors, making the button red. The fact that Rule C comes last in the file does not matter because the tie was already broken by specificity. [1] (https://www.youtube.com/watch?v=8dumjipAW7E&t=1), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/), [3] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [4] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:07:14.648Z",
+          "score": 2,
+          "strengths": [],
+          "weaknesses": [
+            "No answer to the asked question",
+            "Wrong topic discussed"
+          ],
+          "reasoning_summary": "Candidate did not address the question, providing unrelated information about CSS cascade. The answer is fundamentally wrong for the asked topic.",
+          "followUps": [
+            {
+              "question": "Can you explain the differences between var, let, and const in JavaScript?",
+              "answer": "In JavaScript, var, let, and const are keywords used to declare variables, but they differ significantly in scope, reassignment/redeclaration rules, and hoisting behavior. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [2] (https://www.youtube.com/watch?v=xI1RzJNd9IU&t=1)Quick ComparisonFeaturevarletconstScopeFunction / GlobalBlock { }Block { }Can be Reassigned?YesYesNoCan be Redeclared?YesNoNoHoisting BehaviorInitialized as undefinedHoisted, but uninitialized (TDZ)Hoisted, but uninitialized (TDZ)Initial Value Required?NoNoYesCore Differences Explained1. Scope (Where the variable lives)var is function-scoped. This means a variable declared with var is accessible anywhere within the function (or globally if declared outside a function), even inside blocks like if statements or loops. — [Brainly].let and const are block-scoped. They only exist inside the immediate curly braces { } where they are defined, such as an if statement or a for loop. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)javascriptif (true) {\n    var functionScoped = \"I leak outside!\";\n    let blockScoped = \"I am trapped here!\";\n}\nconsole.log(functionScoped); // Logs: \"I leak outside!\"\nconsole.log(blockScoped);    // ReferenceError: blockScoped is not defined\nUse code with caution.2. Reassignment and Redeclarationvar is highly flexible but risky. Var is function-scoped and can be both re-declared and updated, making it the more flexible, yet potentially riskier option... — [Scaler Topics].let can be reassigned but not redeclared within the same scope. This prevents you from accidentally rewriting an existing variable name. [1] (https://www.youtube.com/watch?v=9WIJQDvt4Us&t=34), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)const is strictly immutable to assignment. It can neither be updated nor redeclared. However, a common point of confusion is that objects and arrays declared with const can still have their internal properties or elements mutated. [1] (https://www.explainthis.io/en/swe/js-var-let-const-in-javascript), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)javascriptconst user = { name: \"Alice\" };\nuser.name = \"Bob\"; // This works fine! The object mutated.\nuser = { name: \"Charlie\" }; // TypeError: Assignment to constant variable.\nUse code with caution.3. Hoisting and the Temporal Dead Zone (TDZ)All three keywords are hoisted (lifted to the top of their scope during execution), but they handle initialization differently: [1] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)var is hoisted and immediately initialized with a default value of undefined. You can access it before its actual line of declaration without throwing a crash. [1] (https://brainly.in/question/62257011), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [3] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)let and const are hoisted but remain uninitialized. They sit in a Temporal Dead Zone (TDZ) from the start of the block until the execution reaches the line they are declared. Accessing them early results in a ReferenceError. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [2] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)Modern Best PracticesIt is recommended to use const over let by default, especially for variables whose values should not change... You should only use let when you specifically need to reassign a variable...— [YouTube/Programming Tutorial].Use const by default. This keeps your code predictable and safe from accidental overrides.Use let only when you know a value must change, such as counters in a loop or toggle switches.Avoid var entirely in modern development, as its lax scoping rules tend to introduce silent bugs. [1] (https://www.youtube.com/watch?v=9WIJQDvt4Us&t=34), [2] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const), [3] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)\n",
+              "timedOut": false,
+              "score": 9,
+              "strengths": [
+                "Comprehensive coverage of var, let, const differences",
+                "Clear examples and code snippets",
+                "Accurate explanation of hoisting and TDZ"
+              ],
+              "weaknesses": [
+                "Some repetition and excessive external links"
+              ],
+              "reasoning_summary": "Candidate provided a thorough, accurate, and well-structured answer covering scope, reassignment, redeclaration, hoisting, TDZ, and const immutability, with clear examples. The response was slightly verbose but fully addressed the question."
+            }
+          ]
+        },
+        {
+          "questionId": "2a5962d1-7061-4bb4-b896-ff9556aeeca3",
+          "questionText": "Can you explain how event delegation works in JavaScript?",
+          "answerText": "Event delegation in JavaScript is a design pattern where you attach a single event listener to a parent element to manage events for multiple child elements. [1] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [2] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)Instead of adding separate event listeners to every single child, the parent element \"listens\" for events that travel up the DOM tree. This relies entirely on a mechanism known as event bubbling. [1] (https://www.youtube.com/watch?v=aZ3JWv0ofuA), [2] (https://namastedev.com/blog/understanding-javascript-event-delegation/), [3] (https://dev.to/thesanjeevsharma/event-delegation-pattern-42m9), [4] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)1. The Core Concept: Event BubblingWhen an event (like a click) happens on an element, it doesn't just stay there. The event goes through three phases: [1] (https://rahultomar092.medium.com/event-delegation-in-react-4e0083c6012e)Capturing phase: The event moves down from the root window to the target element.Target phase: The event fires on the actual element you clicked.Bubbling phase: The event travels back up from the target element, through its parents, all the way to the root of the document. [1] (https://www.linkedin.com/pulse/mastering-event-delegation-javascript-comprehensive-guide-aman-jha-tqjec), [2] (https://rahultomar092.medium.com/event-delegation-in-react-4e0083c6012e)“Event delegation is a pattern based on event bubbling, where an event on an element propagates to its parent and ancestors up to the root element.” -- [YouTube].Because the event always travels up to the parent, the parent can intercept it and act on it. [1] (https://www.greatfrontend.com/questions/quiz/explain-event-delegation), [2] (https://namastedev.com/blog/understanding-javascript-event-delegation/)2. Code ExampleImagine a navigation or list structure where clicking an item does something. [1] (https://medium.com/typeofnan/front-end-javascript-interview-question-what-is-event-delegation-e891bee81d7f), [2] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)html<ul id=\"parent-list\">\n  <li class=\"item\">Item 1</li>\n  <li class=\"item\">Item 2</li>\n  <li class=\"item\">Item 3</li>\n</ul>\nUse code with caution.Without Event Delegation (Inefficient)You would have to loop through every <li> and attach a listener. If you have 1,000 items, you create 1,000 listeners. [1] (https://javascript.plainenglish.io/mastering-event-delegation-for-large-scale-javascript-applications-fd2b52c06afd), [2] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [3] (https://medium.com/typeofnan/front-end-javascript-interview-question-what-is-event-delegation-e891bee81d7f)javascript// Creates many identical listener functions in memory\ndocument.querySelectorAll('.item').forEach(item => {\n  item.addEventListener('click', () => console.log('Clicked!'));\n});\nUse code with caution.With Event Delegation (Efficient)You attach just one listener to the <ul> element. Inside the function, you use event.target to pinpoint exactly which child was clicked. [1] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en), [2] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [3] (https://javascript.plainenglish.io/mastering-event-delegation-for-large-scale-javascript-applications-fd2b52c06afd)javascriptconst parent = document.querySelector('#parent-list');\n\nparent.addEventListener('click', function(event) {\n  // Check if the clicked element matches the child we care about\n  if (event.target.matches('.item')) {\n    console.log(`You clicked: ${event.target.innerText}`);\n  }\n});\nUse code with caution.3. Key BenefitsMassive Memory Savings: Fewer event listeners mean less memory overhead, which prevents application lag.Handles Dynamic Elements Automatically: If you add a new <li> to the list using JavaScript after the page loads, you don't need to bind a new event listener to it. The single parent listener naturally catches the event as it bubbles up.Cleaner Code: You write fewer setup functions and need fewer lines of DOM manipulation code. [1] (https://www.youtube.com/watch?v=cOoP8-NPLSo), [2] (https://www.youtube.com/watch?v=3KJI1WZGDrg&t=2), [3] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [4] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en), [5] (https://codefinity.com/blog/Event-Delegation-in-JavaScript), [6] (https://www.youtube.com/watch?v=aZ3JWv0ofuA), [7] (https://www.freecodecamp.org/news/event-delegation-javascript/)4. Limitations to Keep in MindNot All Events Bubble: Certain events like focus, blur, mouseenter, and mouseleave do not propagate up the DOM tree and therefore cannot be delegated natively.CPU Overhead: If your event listener is attached high up (like the document level) and you are tracking a frequent event like mousemove, checking event.target.matches() constantly can slightly lower performance\n",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:08:26.874Z",
+          "score": 9,
+          "strengths": [
+            "Comprehensive coverage of event delegation and event phases",
+            "Clear code examples and practical benefits",
+            "Mentioned limitations and non-bubbling events"
+          ],
+          "weaknesses": [
+            "Some repetition and extensive link references, but overall acceptable"
+          ],
+          "reasoning_summary": "The candidate provided a clear, detailed description of event delegation, covering the core concept, event bubbling phases, code examples, benefits, and limitations. The answer is comprehensive and accurate, fitting the expected depth for a beginner-level interview.",
+          "followUps": []
+        },
+        {
+          "questionId": "77b8ead2-013e-42f0-8466-e37e48c5a9d0",
+          "questionText": "What is the purpose of the 'use strict' directive in JavaScript?",
+          "answerText": "The purpose of the 'use strict' directive in JavaScript is to opt into \"strict mode,\" a restricted variant of the language that enforces stricter parsing and error handling. Introduced in ECMAScript 5 (ES5), it is designed to eliminate silent errors by turning them into runtime or syntax exceptions, making your code safer, cleaner, and easier to optimize. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), [2] (https://www.greatfrontend.com/questions/quiz/what-is-use-strict-what-are-the-advantages-and-disadvantages-to-using-it), [3] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219), [4] (https://www.geeksforgeeks.org/javascript/javascript-strict-mode/)“Strict mode makes several changes to normal JavaScript semantics: Eliminates some JavaScript silent errors by changing them to throw errors.” -- [MDN Web Docs].Key Behavioral ChangesStrict mode alters traditional JavaScript (\"sloppy mode\") behaviors in several critical areas: [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)Prevents Undeclared Variables: In normal JavaScript, assigning a value to an un-declared variable automatically creates a global variable. Strict mode throws a ReferenceError instead. [1] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Fixes this Keyword Behavior: In a standard function, if this is not defined by the context, it defaults to the global object (window in browsers). In strict mode, it remains undefined. [1] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219)Disallows Duplicate Parameters: You cannot name two function parameters the same thing (e.g., function doSomething(x, x) {} will throw an error). [1] (https://sentry.io/answers/javascript-use-strict/), [2] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219)Protects Read-Only Properties: Attempting to write to a non-writable property, a getter-only property, or a non-extensible object will throw a TypeError rather than failing silently. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), [2] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Secures Future Syntax: It reserves extra keywords (like interface, protected, static) so your code won't break when future JavaScript features roll out. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)How to Apply ItYou can use the directive in two scopes, by placing the literal expression at the very top of your file or function block: [1] (https://www.youtube.com/watch?v=rbPKM4EkrGU&t=7), [2] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Global Scope: Place it at the first line of your JavaScript file to enforce strict mode across the entire script.Local Scope: Place it at the first line inside a function body to isolate strict rules solely to that function's scope. [1] (https://sentry.io/answers/javascript-use-strict/), [2] (https://www.youtube.com/watch?v=rbPKM4EkrGU&t=7)",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T10:09:17.243Z",
+          "score": 9,
+          "strengths": [
+            "Clear description of strict mode purpose and benefits",
+            "Detailed list of behavioral changes",
+            "Explanation of scope application"
+          ],
+          "weaknesses": [
+            "Includes many external links; could be more concise"
+          ],
+          "reasoning_summary": "Candidate provided a comprehensive, accurate explanation of 'use strict', covering its purpose, key behavioral changes, and application. The response is well-structured and demonstrates strong understanding, fitting the expectations for a beginner-level interview.",
+          "followUps": []
+        }
+      ],
+      "currentQuestionIndex": 5,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T09:35:10.517Z",
+      "attemptNumber": 1,
+      "completedAt": "2026-09-07T10:09:21.623Z",
+      "scorecard": {
+        "overallScore": 5.5,
+        "totalQuestions": 6,
+        "answeredQuestions": 6,
+        "strengths": [
+          "Excellent grasp of box-sizing property",
+          "Clear explanation of event delegation",
+          "Strong understanding of use strict directive"
+        ],
+        "improvementAreas": [
+          "Need to address CSS box model details",
+          "Improve knowledge of CSS specificity",
+          "Understand JavaScript variable declarations (var, let, const)"
+        ],
+        "summary": "The candidate demonstrates strong competence in specific CSS and JavaScript concepts such as box-sizing, event delegation, and strict mode, scoring 9/10 on those questions. However, foundational topics like the CSS box model, specificity, and JavaScript variable declarations were not adequately covered, indicating areas for improvement. Overall, the candidate shows potential but requires further study of core fundamentals.",
+        "questionBreakdown": [
+          {
+            "questionNumber": 1,
+            "questionText": "What is the box model in CSS? Explain margin, border, padding, and content.",
+            "score": 2,
+            "strengths": [],
+            "weaknesses": [
+              "No answer to the question",
+              "Lack of explanation on CSS concepts"
+            ],
+            "reasoning_summary": "Answer did not address the question; no explanation provided.",
+            "hasFollowUp": true
+          },
+          {
+            "questionNumber": 2,
+            "questionText": "Can you explain how the 'box-sizing' property changes the way width and height are calculated in the CSS box model?",
+            "score": 9,
+            "strengths": [
+              "Clear, detailed explanation of both values",
+              "Use of formulas and examples",
+              "Practical advice on global application"
+            ],
+            "weaknesses": [
+              "Overly verbose for a brief interview response",
+              "Some redundancy in citations"
+            ],
+            "reasoning_summary": "The answer accurately described the purpose of `box-sizing`, detailed both `content-box` and `border-box` with formulas, examples, and a comparison table. It included practical usage tips and references, demonstrating strong depth and clarity for a beginner-level interview.",
+            "hasFollowUp": false
+          },
+          {
+            "questionNumber": 3,
+            "questionText": "What is CSS specificity and how does it affect which styles are applied to an element?",
+            "score": 2,
+            "strengths": [],
+            "weaknesses": [
+              "No answer",
+              "Lack of understanding of CSS specificity"
+            ],
+            "reasoning_summary": "Answer did not address the question; candidate admitted lack of knowledge. No explanation provided.",
+            "hasFollowUp": true
+          },
+          {
+            "questionNumber": 4,
+            "questionText": "What are the differences between var, let, and const in JavaScript?",
+            "score": 2,
+            "strengths": [],
+            "weaknesses": [
+              "No answer to the asked question",
+              "Wrong topic discussed"
+            ],
+            "reasoning_summary": "Candidate did not address the question, providing unrelated information about CSS cascade. The answer is fundamentally wrong for the asked topic.",
+            "hasFollowUp": true
+          },
+          {
+            "questionNumber": 5,
+            "questionText": "Can you explain how event delegation works in JavaScript?",
+            "score": 9,
+            "strengths": [
+              "Comprehensive coverage of event delegation and event phases",
+              "Clear code examples and practical benefits",
+              "Mentioned limitations and non-bubbling events"
+            ],
+            "weaknesses": [
+              "Some repetition and extensive link references, but overall acceptable"
+            ],
+            "reasoning_summary": "The candidate provided a clear, detailed description of event delegation, covering the core concept, event bubbling phases, code examples, benefits, and limitations. The answer is comprehensive and accurate, fitting the expected depth for a beginner-level interview.",
+            "hasFollowUp": false
+          },
+          {
+            "questionNumber": 6,
+            "questionText": "What is the purpose of the 'use strict' directive in JavaScript?",
+            "score": 9,
+            "strengths": [
+              "Clear description of strict mode purpose and benefits",
+              "Detailed list of behavioral changes",
+              "Explanation of scope application"
+            ],
+            "weaknesses": [
+              "Includes many external links; could be more concise"
+            ],
+            "reasoning_summary": "Candidate provided a comprehensive, accurate explanation of 'use strict', covering its purpose, key behavioral changes, and application. The response is well-structured and demonstrates strong understanding, fitting the expectations for a beginner-level interview.",
+            "hasFollowUp": false
+          }
+        ],
+        "role": "Frontend Developer",
+        "difficulty": "beginner",
+        "completedAt": "2026-09-07T10:09:21.623Z",
+        "attemptNumber": 1
+      }
+    },
+    "eb6aab4e-daab-48fd-bcea-ad9645318e8d": {
+      "id": "eb6aab4e-daab-48fd-bcea-ad9645318e8d",
+      "role": "Frontend Developer",
+      "difficulty": "beginner",
+      "status": "active",
+      "questions": [
+        {
+          "id": "468bc286-cbe9-46c8-87c1-d368280cc742",
+          "text": "What is the box model in CSS? Explain margin, border, padding, and content.",
+          "order": 1
+        },
+        {
+          "id": "0434ef24-b37e-450d-8a6c-d89850a1f35f",
+          "text": "What is useState in React and when do you use it?",
+          "order": 2
+        },
+        {
+          "id": "2238e61b-3eaa-42c4-bd9b-65484a72c65f",
+          "text": "What is a CSS flexbox and when would you use it?",
+          "order": 3
+        },
+        {
+          "id": "dca268eb-ccf6-43bf-833f-3e0e7cdc7c61",
+          "text": "What are the differences between var, let, and const in JavaScript?",
+          "order": 4
+        },
+        {
+          "id": "2a5962d1-7061-4bb4-b896-ff9556aeeca3",
+          "text": "Explain what a component is in React and how props work.",
+          "order": 5
+        },
+        {
+          "id": "77b8ead2-013e-42f0-8466-e37e48c5a9d0",
+          "text": "What is the DOM and how does JavaScript interact with it?",
+          "order": 6
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:20:14.822Z",
+      "attemptNumber": 2,
+      "originalSessionId": "bbb8133a-8c66-4756-ba45-7d456eb84a97"
+    },
+    "0ff4e69c-91c5-4c74-b09c-1a0970b124fc": {
+      "id": "0ff4e69c-91c5-4c74-b09c-1a0970b124fc",
+      "role": "React Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "8b9befb8-c7c7-46eb-820d-db413981a72d",
+          "text": "Explain how you would convert a class component that uses lifecycle methods to a functional component using hooks. What are the trade-offs?",
+          "order": 1,
+          "topic": "React Hooks & Lifecycle",
+          "skill": "Component Conversion",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of hooks and lifecycle mapping",
+          "rubric": {
+            "required": [
+              "React hooks",
+              "useEffect",
+              "useState",
+              "lifecycle mapping",
+              "componentDidMount",
+              "componentDidUpdate",
+              "componentWillUnmount"
+            ],
+            "optional": [
+              "useRef",
+              "useLayoutEffect",
+              "custom hooks"
+            ],
+            "requiredConcepts": [
+              "React hooks",
+              "useEffect",
+              "useState",
+              "lifecycle mapping",
+              "componentDidMount",
+              "componentDidUpdate",
+              "componentWillUnmount"
+            ],
+            "optionalConcepts": [
+              "useRef",
+              "useLayoutEffect",
+              "custom hooks"
+            ],
+            "majorMisconceptions": [
+              "Assuming useEffect runs after every render",
+              "Misunderstanding cleanup functions"
+            ]
+          },
+          "normalizedText": "explain how you would convert a class component that uses lifecycle methods to a functional component using hooks what are the trade offs",
+          "hash": "0e4390e9761b1a5e79ae900f331a801e3e70aab5ce6a405f195f57a34c59359f",
+          "askedAt": "2026-09-07T10:44:30.480Z"
+        },
+        {
+          "id": "f40cc694-e102-48f8-aa15-3e1eee02fdd7",
+          "text": "Explain how you would use React Context to share data across deeply nested components without causing unnecessary re-renders, and what pitfalls you should avoid.",
+          "order": 2,
+          "topic": "Context API & Performance",
+          "skill": "State Management",
+          "difficulty": "intermediate",
+          "type": "scenario",
+          "intent": "Test understanding of context usage and re-render optimization",
+          "rubric": {
+            "required": [
+              "React Context API",
+              "Provider/Consumer pattern",
+              "Re-render behavior"
+            ],
+            "optional": [
+              "useMemo",
+              "useCallback",
+              "React.memo",
+              "useReducer"
+            ],
+            "requiredConcepts": [
+              "React Context API",
+              "Provider/Consumer pattern",
+              "Re-render behavior"
+            ],
+            "optionalConcepts": [
+              "useMemo",
+              "useCallback",
+              "React.memo",
+              "useReducer"
+            ],
+            "majorMisconceptions": [
+              "Assuming context updates always cause all consumers to re-render",
+              "Ignoring memoization",
+              "Using context for global state without considering performance"
+            ]
+          },
+          "normalizedText": "explain how you would use react context to share data across deeply nested components without causing unnecessary re renders and what pitfalls you should avoid",
+          "hash": "b9636188797d46daa456ab4128f2c5c819b08558ee69ee8af14f104030789afe",
+          "askedAt": "2026-09-07T10:44:32.578Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "8b9befb8-c7c7-46eb-820d-db413981a72d",
+          "text": "Explain how you would convert a class component that uses lifecycle methods to a functional component using hooks. What are the trade-offs?",
+          "order": 1,
+          "topic": "React Hooks & Lifecycle",
+          "skill": "Component Conversion",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of hooks and lifecycle mapping",
+          "rubric": {
+            "required": [
+              "React hooks",
+              "useEffect",
+              "useState",
+              "lifecycle mapping",
+              "componentDidMount",
+              "componentDidUpdate",
+              "componentWillUnmount"
+            ],
+            "optional": [
+              "useRef",
+              "useLayoutEffect",
+              "custom hooks"
+            ],
+            "requiredConcepts": [
+              "React hooks",
+              "useEffect",
+              "useState",
+              "lifecycle mapping",
+              "componentDidMount",
+              "componentDidUpdate",
+              "componentWillUnmount"
+            ],
+            "optionalConcepts": [
+              "useRef",
+              "useLayoutEffect",
+              "custom hooks"
+            ],
+            "majorMisconceptions": [
+              "Assuming useEffect runs after every render",
+              "Misunderstanding cleanup functions"
+            ]
+          },
+          "normalizedText": "explain how you would convert a class component that uses lifecycle methods to a functional component using hooks what are the trade offs",
+          "hash": "0e4390e9761b1a5e79ae900f331a801e3e70aab5ce6a405f195f57a34c59359f",
+          "askedAt": "2026-09-07T10:44:30.480Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 1,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:44:30.480Z",
+      "attemptNumber": 1
+    },
+    "1c311f53-247a-4fe5-984b-9f97e282c3a8": {
+      "id": "1c311f53-247a-4fe5-984b-9f97e282c3a8",
+      "role": "Full-Stack Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "3ad2d234-14d2-41b4-9830-8f065c355f3b",
+          "text": "Explain how you would implement optimistic concurrency control in a RESTful API that updates user profiles. What database mechanisms would you use and how would you handle conflicts on the client side?",
+          "order": 1,
+          "topic": "concurrency",
+          "skill": "backend API",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of optimistic concurrency, conflict resolution, and client handling.",
+          "rubric": {
+            "required": [
+              "optimistic concurrency",
+              "entity versioning",
+              "HTTP conflict status",
+              "database row version"
+            ],
+            "optional": [
+              "pessimistic locking",
+              "ETag header"
+            ],
+            "requiredConcepts": [
+              "optimistic concurrency",
+              "entity versioning",
+              "HTTP conflict status",
+              "database row version"
+            ],
+            "optionalConcepts": [
+              "pessimistic locking",
+              "ETag header"
+            ],
+            "majorMisconceptions": [
+              "confusing optimistic with pessimistic locking",
+              "assuming DB auto-resolves conflicts"
+            ]
+          },
+          "normalizedText": "explain how you would implement optimistic concurrency control in a restful api that updates user profiles what database mechanisms would you use and how would you handle conflicts on the client side",
+          "hash": "e82948d8a52511ea1cc8ce44a84922d11b7a1e30b46343d5c28a210204133209",
+          "askedAt": "2026-09-07T10:45:01.961Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "3ad2d234-14d2-41b4-9830-8f065c355f3b",
+          "text": "Explain how you would implement optimistic concurrency control in a RESTful API that updates user profiles. What database mechanisms would you use and how would you handle conflicts on the client side?",
+          "order": 1,
+          "topic": "concurrency",
+          "skill": "backend API",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of optimistic concurrency, conflict resolution, and client handling.",
+          "rubric": {
+            "required": [
+              "optimistic concurrency",
+              "entity versioning",
+              "HTTP conflict status",
+              "database row version"
+            ],
+            "optional": [
+              "pessimistic locking",
+              "ETag header"
+            ],
+            "requiredConcepts": [
+              "optimistic concurrency",
+              "entity versioning",
+              "HTTP conflict status",
+              "database row version"
+            ],
+            "optionalConcepts": [
+              "pessimistic locking",
+              "ETag header"
+            ],
+            "majorMisconceptions": [
+              "confusing optimistic with pessimistic locking",
+              "assuming DB auto-resolves conflicts"
+            ]
+          },
+          "normalizedText": "explain how you would implement optimistic concurrency control in a restful api that updates user profiles what database mechanisms would you use and how would you handle conflicts on the client side",
+          "hash": "e82948d8a52511ea1cc8ce44a84922d11b7a1e30b46343d5c28a210204133209",
+          "askedAt": "2026-09-07T10:45:01.961Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:45:01.962Z",
+      "attemptNumber": 1
+    },
+    "a6e5257c-65d4-4f92-b8bc-1339addcfcc3": {
+      "id": "a6e5257c-65d4-4f92-b8bc-1339addcfcc3",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "b4c982d7-796c-4e1e-90a1-e8c9dba59b86",
+          "text": "Explain the difference between a stack and a queue, and give a real‑world example where each would be appropriate.",
+          "order": 1,
+          "topic": "Data Structures",
+          "skill": "Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Assess understanding of basic data structure concepts and ability to relate to real scenarios.",
+          "rubric": {
+            "required": [
+              "LIFO vs FIFO behavior",
+              "Use cases"
+            ],
+            "optional": [
+              "Time and space complexity"
+            ],
+            "requiredConcepts": [
+              "LIFO vs FIFO behavior",
+              "Use cases"
+            ],
+            "optionalConcepts": [
+              "Time and space complexity"
+            ],
+            "majorMisconceptions": [
+              "Confusing LIFO with FIFO",
+              "Assuming all queues are implemented as arrays"
+            ]
+          },
+          "normalizedText": "explain the difference between a stack and a queue and give a real‑world example where each would be appropriate",
+          "hash": "5716d98891991152944612cced0013355e5dc35d95a3b73ff41f914e9ee74c76",
+          "askedAt": "2026-09-07T10:45:14.452Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "b4c982d7-796c-4e1e-90a1-e8c9dba59b86",
+          "text": "Explain the difference between a stack and a queue, and give a real‑world example where each would be appropriate.",
+          "order": 1,
+          "topic": "Data Structures",
+          "skill": "Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Assess understanding of basic data structure concepts and ability to relate to real scenarios.",
+          "rubric": {
+            "required": [
+              "LIFO vs FIFO behavior",
+              "Use cases"
+            ],
+            "optional": [
+              "Time and space complexity"
+            ],
+            "requiredConcepts": [
+              "LIFO vs FIFO behavior",
+              "Use cases"
+            ],
+            "optionalConcepts": [
+              "Time and space complexity"
+            ],
+            "majorMisconceptions": [
+              "Confusing LIFO with FIFO",
+              "Assuming all queues are implemented as arrays"
+            ]
+          },
+          "normalizedText": "explain the difference between a stack and a queue and give a real‑world example where each would be appropriate",
+          "hash": "5716d98891991152944612cced0013355e5dc35d95a3b73ff41f914e9ee74c76",
+          "askedAt": "2026-09-07T10:45:14.452Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:45:14.453Z",
+      "attemptNumber": 1
+    },
+    "2939286e-b876-43cd-8af7-5761981f00e1": {
+      "id": "2939286e-b876-43cd-8af7-5761981f00e1",
+      "role": "React Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "74856553-23fe-4c82-9808-b19f1a58f2e7",
+          "text": "Explain the difference between React's useEffect dependency array and why it is important for preventing unnecessary re-renders and avoiding infinite loops.",
+          "order": 1,
+          "topic": "React Hooks",
+          "skill": "React fundamentals",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of useEffect dependencies and component lifecycle management",
+          "rubric": {
+            "required": [
+              "useEffect",
+              "dependency array",
+              "component lifecycle"
+            ],
+            "optional": [
+              "stale closures",
+              "lazy initialization"
+            ],
+            "requiredConcepts": [
+              "useEffect",
+              "dependency array",
+              "component lifecycle"
+            ],
+            "optionalConcepts": [
+              "stale closures",
+              "lazy initialization"
+            ],
+            "majorMisconceptions": [
+              "Always include all dependencies",
+              "Ignoring dependency array leads to bugs"
+            ]
+          },
+          "normalizedText": "explain the difference between react s useeffect dependency array and why it is important for preventing unnecessary re renders and avoiding infinite loops",
+          "hash": "8f790b3edb7950dc98f5f6deba6fb9bb25621aa5ddafde15fbc27bbcbfcfc3a0",
+          "askedAt": "2026-09-07T10:52:59.059Z"
+        },
+        {
+          "id": "2bc15816-e867-4e0b-90d9-a7e989081823",
+          "text": "You have a parent component that passes a callback function to a child component. The child component is wrapped in React.memo but still re-renders on every parent render. How would you prevent unnecessary re-renders? Explain the concepts involved.",
+          "order": 2,
+          "topic": "Performance Optimization",
+          "skill": "React Performance",
+          "difficulty": "intermediate",
+          "type": "practical",
+          "intent": "Test candidate's understanding of memoization and referential equality in React.",
+          "rubric": {
+            "required": [
+              "React.memo",
+              "useCallback",
+              "referential equality",
+              "re-render triggers"
+            ],
+            "optional": [
+              "useMemo",
+              "React DevTools profiling"
+            ],
+            "requiredConcepts": [
+              "React.memo",
+              "useCallback",
+              "referential equality",
+              "re-render triggers"
+            ],
+            "optionalConcepts": [
+              "useMemo",
+              "React DevTools profiling"
+            ],
+            "majorMisconceptions": [
+              "Using useCallback on every function without dependency array",
+              "Assuming React.memo automatically prevents re-renders regardless of props"
+            ]
+          },
+          "normalizedText": "you have a parent component that passes a callback function to a child component the child component is wrapped in react memo but still re renders on every parent render how would you prevent unnecessary re renders explain the concepts involved",
+          "hash": "2b0d3918b60e84ed5e0a75db21a8268defa0a22d068c60e5be515ecf13855f30",
+          "askedAt": "2026-09-07T10:53:12.334Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "74856553-23fe-4c82-9808-b19f1a58f2e7",
+          "text": "Explain the difference between React's useEffect dependency array and why it is important for preventing unnecessary re-renders and avoiding infinite loops.",
+          "order": 1,
+          "topic": "React Hooks",
+          "skill": "React fundamentals",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of useEffect dependencies and component lifecycle management",
+          "rubric": {
+            "required": [
+              "useEffect",
+              "dependency array",
+              "component lifecycle"
+            ],
+            "optional": [
+              "stale closures",
+              "lazy initialization"
+            ],
+            "requiredConcepts": [
+              "useEffect",
+              "dependency array",
+              "component lifecycle"
+            ],
+            "optionalConcepts": [
+              "stale closures",
+              "lazy initialization"
+            ],
+            "majorMisconceptions": [
+              "Always include all dependencies",
+              "Ignoring dependency array leads to bugs"
+            ]
+          },
+          "normalizedText": "explain the difference between react s useeffect dependency array and why it is important for preventing unnecessary re renders and avoiding infinite loops",
+          "hash": "8f790b3edb7950dc98f5f6deba6fb9bb25621aa5ddafde15fbc27bbcbfcfc3a0",
+          "askedAt": "2026-09-07T10:52:59.059Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 1,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:52:59.059Z",
+      "attemptNumber": 1
+    },
+    "e59d93d2-25e5-42ce-90d6-659832615809": {
+      "id": "e59d93d2-25e5-42ce-90d6-659832615809",
+      "role": "Full-Stack Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "59b5abfa-f0ed-48f5-b13f-9c7c0b8002b6",
+          "text": "Explain the difference between server-side rendering (SSR) and client-side rendering (CSR) in a React application, and when you would choose each approach.",
+          "order": 1,
+          "topic": "Rendering Strategies",
+          "skill": "Front-end Architecture",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of rendering trade-offs and use cases.",
+          "rubric": {
+            "required": [
+              "SSR",
+              "CSR",
+              "hydration",
+              "SEO",
+              "initial load performance"
+            ],
+            "optional": [
+              "code splitting",
+              "caching strategies",
+              "edge rendering"
+            ],
+            "requiredConcepts": [
+              "SSR",
+              "CSR",
+              "hydration",
+              "SEO",
+              "initial load performance"
+            ],
+            "optionalConcepts": [
+              "code splitting",
+              "caching strategies",
+              "edge rendering"
+            ],
+            "majorMisconceptions": [
+              "SSR is always faster",
+              "CSR cannot be used for SEO"
+            ]
+          },
+          "normalizedText": "explain the difference between server side rendering ssr and client side rendering csr in a react application and when you would choose each approach",
+          "hash": "a79f29457fc510bd72cf1cb15c9eed512c4b233f207cfb26665804f5d83b8d05",
+          "askedAt": "2026-09-07T10:53:38.566Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "59b5abfa-f0ed-48f5-b13f-9c7c0b8002b6",
+          "text": "Explain the difference between server-side rendering (SSR) and client-side rendering (CSR) in a React application, and when you would choose each approach.",
+          "order": 1,
+          "topic": "Rendering Strategies",
+          "skill": "Front-end Architecture",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of rendering trade-offs and use cases.",
+          "rubric": {
+            "required": [
+              "SSR",
+              "CSR",
+              "hydration",
+              "SEO",
+              "initial load performance"
+            ],
+            "optional": [
+              "code splitting",
+              "caching strategies",
+              "edge rendering"
+            ],
+            "requiredConcepts": [
+              "SSR",
+              "CSR",
+              "hydration",
+              "SEO",
+              "initial load performance"
+            ],
+            "optionalConcepts": [
+              "code splitting",
+              "caching strategies",
+              "edge rendering"
+            ],
+            "majorMisconceptions": [
+              "SSR is always faster",
+              "CSR cannot be used for SEO"
+            ]
+          },
+          "normalizedText": "explain the difference between server side rendering ssr and client side rendering csr in a react application and when you would choose each approach",
+          "hash": "a79f29457fc510bd72cf1cb15c9eed512c4b233f207cfb26665804f5d83b8d05",
+          "askedAt": "2026-09-07T10:53:38.566Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:53:38.567Z",
+      "attemptNumber": 1
+    },
+    "4fe809e7-ea1c-4dd7-9bb2-a14a6a1ce6b3": {
+      "id": "4fe809e7-ea1c-4dd7-9bb2-a14a6a1ce6b3",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "275c81af-fe9a-4722-8563-8ba8f15e0f28",
+          "text": "Explain what a loop is in programming and describe a scenario where you would choose a for loop over a while loop.",
+          "order": 1,
+          "topic": "Control Flow",
+          "skill": "Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of loop constructs and decision making.",
+          "rubric": {
+            "required": [
+              "loop definition",
+              "iteration variable",
+              "termination condition"
+            ],
+            "optional": [
+              "difference between for and while loops"
+            ],
+            "requiredConcepts": [
+              "loop definition",
+              "iteration variable",
+              "termination condition"
+            ],
+            "optionalConcepts": [
+              "difference between for and while loops"
+            ],
+            "majorMisconceptions": [
+              "confusing loop variable with loop condition",
+              "believing for loops are always better than while loops"
+            ]
+          },
+          "normalizedText": "explain what a loop is in programming and describe a scenario where you would choose a for loop over a while loop",
+          "hash": "04cc03470b504427ea6ce5caaee93da53789ba66802205e0f44b1d9c86e103e5",
+          "askedAt": "2026-09-07T10:54:53.869Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "275c81af-fe9a-4722-8563-8ba8f15e0f28",
+          "text": "Explain what a loop is in programming and describe a scenario where you would choose a for loop over a while loop.",
+          "order": 1,
+          "topic": "Control Flow",
+          "skill": "Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of loop constructs and decision making.",
+          "rubric": {
+            "required": [
+              "loop definition",
+              "iteration variable",
+              "termination condition"
+            ],
+            "optional": [
+              "difference between for and while loops"
+            ],
+            "requiredConcepts": [
+              "loop definition",
+              "iteration variable",
+              "termination condition"
+            ],
+            "optionalConcepts": [
+              "difference between for and while loops"
+            ],
+            "majorMisconceptions": [
+              "confusing loop variable with loop condition",
+              "believing for loops are always better than while loops"
+            ]
+          },
+          "normalizedText": "explain what a loop is in programming and describe a scenario where you would choose a for loop over a while loop",
+          "hash": "04cc03470b504427ea6ce5caaee93da53789ba66802205e0f44b1d9c86e103e5",
+          "askedAt": "2026-09-07T10:54:53.869Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:54:53.869Z",
+      "attemptNumber": 1
+    },
+    "9ca863ad-a636-41b0-a82e-79a4485cc2e6": {
+      "id": "9ca863ad-a636-41b0-a82e-79a4485cc2e6",
+      "role": "React Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "2e8967e1-c754-4a8d-a9ce-55c7f9ede877",
+          "text": "Explain how you would optimize a React component that re-renders frequently due to state changes in a parent component. What techniques would you use?",
+          "order": 1,
+          "topic": "Performance Optimization",
+          "skill": "React",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of component optimization techniques",
+          "rubric": {
+            "required": [
+              "React.memo",
+              "useMemo",
+              "useCallback",
+              "shouldComponentUpdate"
+            ],
+            "optional": [
+              "React Profiler",
+              "Virtualization",
+              "Immutable data structures"
+            ],
+            "requiredConcepts": [
+              "React.memo",
+              "useMemo",
+              "useCallback",
+              "shouldComponentUpdate"
+            ],
+            "optionalConcepts": [
+              "React Profiler",
+              "Virtualization",
+              "Immutable data structures"
+            ],
+            "majorMisconceptions": [
+              "Assuming memoization alone fixes performance",
+              "Overusing memoization without profiling"
+            ]
+          },
+          "normalizedText": "explain how you would optimize a react component that re renders frequently due to state changes in a parent component what techniques would you use",
+          "hash": "d8605dd0ff0fa24c564cc9ffdc23d521e0b9b0b8d154c8ab6102351e170ef537",
+          "askedAt": "2026-09-07T10:55:02.706Z"
+        },
+        {
+          "id": "2c14258e-1360-41ec-83e8-525d9466323b",
+          "text": "Describe how you would create a reusable custom hook for data fetching that supports cancellation and basic caching. Explain the React hooks you would use and how you would manage the cache across component mounts.",
+          "order": 2,
+          "topic": "Custom Hooks & Data Fetching",
+          "skill": "React Hooks",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of useEffect cleanup, state management, and caching patterns in hooks.",
+          "rubric": {
+            "required": [
+              "useEffect",
+              "useState",
+              "fetch/axios",
+              "AbortController",
+              "cleanup"
+            ],
+            "optional": [
+              "useRef",
+              "useMemo",
+              "useCallback",
+              "simple in-memory cache"
+            ],
+            "requiredConcepts": [
+              "useEffect",
+              "useState",
+              "fetch/axios",
+              "AbortController",
+              "cleanup"
+            ],
+            "optionalConcepts": [
+              "useRef",
+              "useMemo",
+              "useCallback",
+              "simple in-memory cache"
+            ],
+            "majorMisconceptions": [
+              "Assuming fetch automatically cancels on unmount",
+              "Not handling dependency array correctly",
+              "Ignoring stale data in cache"
+            ]
+          },
+          "normalizedText": "describe how you would create a reusable custom hook for data fetching that supports cancellation and basic caching explain the react hooks you would use and how you would manage the cache across component mounts",
+          "hash": "0382ffeeeb68a3d7a5c2571d864364cae3c46591ae49abf51f1fccc760c38ad1",
+          "askedAt": "2026-09-07T10:55:04.995Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "2e8967e1-c754-4a8d-a9ce-55c7f9ede877",
+          "text": "Explain how you would optimize a React component that re-renders frequently due to state changes in a parent component. What techniques would you use?",
+          "order": 1,
+          "topic": "Performance Optimization",
+          "skill": "React",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess understanding of component optimization techniques",
+          "rubric": {
+            "required": [
+              "React.memo",
+              "useMemo",
+              "useCallback",
+              "shouldComponentUpdate"
+            ],
+            "optional": [
+              "React Profiler",
+              "Virtualization",
+              "Immutable data structures"
+            ],
+            "requiredConcepts": [
+              "React.memo",
+              "useMemo",
+              "useCallback",
+              "shouldComponentUpdate"
+            ],
+            "optionalConcepts": [
+              "React Profiler",
+              "Virtualization",
+              "Immutable data structures"
+            ],
+            "majorMisconceptions": [
+              "Assuming memoization alone fixes performance",
+              "Overusing memoization without profiling"
+            ]
+          },
+          "normalizedText": "explain how you would optimize a react component that re renders frequently due to state changes in a parent component what techniques would you use",
+          "hash": "d8605dd0ff0fa24c564cc9ffdc23d521e0b9b0b8d154c8ab6102351e170ef537",
+          "askedAt": "2026-09-07T10:55:02.706Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 1,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:55:02.706Z",
+      "attemptNumber": 1
+    },
+    "a539b5db-a2ff-4465-beb9-9459864bc29c": {
+      "id": "a539b5db-a2ff-4465-beb9-9459864bc29c",
+      "role": "Full-Stack Developer",
+      "difficulty": "intermediate",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "32b5bb1b-88f9-40b2-9e19-59b925ddec97",
+          "text": "Explain how you would design a paginated REST API endpoint for retrieving a list of products, including considerations for filtering, sorting, and security. What database queries and HTTP status codes would you use?",
+          "order": 1,
+          "topic": "API Design",
+          "skill": "Backend Architecture",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess API design, pagination, filtering, sorting, security, and database query construction.",
+          "rubric": {
+            "required": [
+              "RESTful principles",
+              "pagination (offset/limit or cursor)",
+              "filtering and sorting mechanisms",
+              "SQL query construction",
+              "HTTP status codes",
+              "authentication/authorization"
+            ],
+            "optional": [
+              "cursor-based pagination",
+              "rate limiting",
+              "caching headers (ETag/Cache-Control)"
+            ],
+            "requiredConcepts": [
+              "RESTful principles",
+              "pagination (offset/limit or cursor)",
+              "filtering and sorting mechanisms",
+              "SQL query construction",
+              "HTTP status codes",
+              "authentication/authorization"
+            ],
+            "optionalConcepts": [
+              "cursor-based pagination",
+              "rate limiting",
+              "caching headers (ETag/Cache-Control)"
+            ],
+            "majorMisconceptions": [
+              "using GET for state changes",
+              "ignoring authentication/authorization",
+              "over-fetching data"
+            ]
+          },
+          "normalizedText": "explain how you would design a paginated rest api endpoint for retrieving a list of products including considerations for filtering sorting and security what database queries and http status codes would you use",
+          "hash": "3ae9aa86ea5b89194d6be9165e2460e05bfceaaf2ca90d0af39b3b66e7bbbb5a",
+          "askedAt": "2026-09-07T10:55:43.810Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "32b5bb1b-88f9-40b2-9e19-59b925ddec97",
+          "text": "Explain how you would design a paginated REST API endpoint for retrieving a list of products, including considerations for filtering, sorting, and security. What database queries and HTTP status codes would you use?",
+          "order": 1,
+          "topic": "API Design",
+          "skill": "Backend Architecture",
+          "difficulty": "intermediate",
+          "type": "conceptual",
+          "intent": "Assess API design, pagination, filtering, sorting, security, and database query construction.",
+          "rubric": {
+            "required": [
+              "RESTful principles",
+              "pagination (offset/limit or cursor)",
+              "filtering and sorting mechanisms",
+              "SQL query construction",
+              "HTTP status codes",
+              "authentication/authorization"
+            ],
+            "optional": [
+              "cursor-based pagination",
+              "rate limiting",
+              "caching headers (ETag/Cache-Control)"
+            ],
+            "requiredConcepts": [
+              "RESTful principles",
+              "pagination (offset/limit or cursor)",
+              "filtering and sorting mechanisms",
+              "SQL query construction",
+              "HTTP status codes",
+              "authentication/authorization"
+            ],
+            "optionalConcepts": [
+              "cursor-based pagination",
+              "rate limiting",
+              "caching headers (ETag/Cache-Control)"
+            ],
+            "majorMisconceptions": [
+              "using GET for state changes",
+              "ignoring authentication/authorization",
+              "over-fetching data"
+            ]
+          },
+          "normalizedText": "explain how you would design a paginated rest api endpoint for retrieving a list of products including considerations for filtering sorting and security what database queries and http status codes would you use",
+          "hash": "3ae9aa86ea5b89194d6be9165e2460e05bfceaaf2ca90d0af39b3b66e7bbbb5a",
+          "askedAt": "2026-09-07T10:55:43.810Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:55:43.811Z",
+      "attemptNumber": 1
+    },
+    "61da3468-1442-4a0e-95aa-aa242555eca5": {
+      "id": "61da3468-1442-4a0e-95aa-aa242555eca5",
+      "role": "Software Engineer",
+      "difficulty": "beginner",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "08bf09e0-e002-4681-a189-8a116466a1af",
+          "text": "Explain the difference between an array and a linked list, and give a scenario where a linked list would be preferable.",
+          "order": 1,
+          "topic": "Data Structures",
+          "skill": "Data Structures",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Assess understanding of basic data structures and when to use them.",
+          "rubric": {
+            "required": [
+              "array",
+              "linked list",
+              "dynamic resizing",
+              "traversal",
+              "memory allocation"
+            ],
+            "optional": [
+              "time complexity",
+              "cache locality"
+            ],
+            "requiredConcepts": [
+              "array",
+              "linked list",
+              "dynamic resizing",
+              "traversal",
+              "memory allocation"
+            ],
+            "optionalConcepts": [
+              "time complexity",
+              "cache locality"
+            ],
+            "majorMisconceptions": [
+              "thinking arrays are always better",
+              "ignoring memory overhead"
+            ]
+          },
+          "normalizedText": "explain the difference between an array and a linked list and give a scenario where a linked list would be preferable",
+          "hash": "0e3095d6b2c6e76cf8360c38a908693ba08376bf2d6bcc0452f3787c58b7da0b",
+          "askedAt": "2026-09-07T10:55:46.107Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "08bf09e0-e002-4681-a189-8a116466a1af",
+          "text": "Explain the difference between an array and a linked list, and give a scenario where a linked list would be preferable.",
+          "order": 1,
+          "topic": "Data Structures",
+          "skill": "Data Structures",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Assess understanding of basic data structures and when to use them.",
+          "rubric": {
+            "required": [
+              "array",
+              "linked list",
+              "dynamic resizing",
+              "traversal",
+              "memory allocation"
+            ],
+            "optional": [
+              "time complexity",
+              "cache locality"
+            ],
+            "requiredConcepts": [
+              "array",
+              "linked list",
+              "dynamic resizing",
+              "traversal",
+              "memory allocation"
+            ],
+            "optionalConcepts": [
+              "time complexity",
+              "cache locality"
+            ],
+            "majorMisconceptions": [
+              "thinking arrays are always better",
+              "ignoring memory overhead"
+            ]
+          },
+          "normalizedText": "explain the difference between an array and a linked list and give a scenario where a linked list would be preferable",
+          "hash": "0e3095d6b2c6e76cf8360c38a908693ba08376bf2d6bcc0452f3787c58b7da0b",
+          "askedAt": "2026-09-07T10:55:46.107Z"
+        }
+      ],
+      "answers": [],
+      "currentQuestionIndex": 0,
+      "currentFollowUpDepth": 0,
+      "createdAt": "2026-09-07T10:55:46.108Z",
+      "attemptNumber": 1
+    },
+    "402a4567-4a84-4595-92c2-5d188494a0b7": {
+      "id": "402a4567-4a84-4595-92c2-5d188494a0b7",
+      "role": "Full-Stack Developer",
+      "difficulty": "beginner",
+      "totalQuestions": 6,
+      "status": "active",
+      "questions": [
+        {
+          "id": "fd0b1101-4c7c-451b-aeab-c1eb315b88b2",
+          "text": "Explain the difference between a GET and a POST request in HTTP, and give an example of when you would use each.",
+          "order": 1,
+          "topic": "HTTP Methods",
+          "skill": "Web Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of HTTP request semantics and appropriate usage",
+          "rubric": {
+            "required": [
+              "GET vs POST semantics",
+              "idempotency",
+              "data inclusion in URL vs body"
+            ],
+            "optional": [
+              "caching behavior",
+              "authentication considerations"
+            ],
+            "requiredConcepts": [
+              "GET vs POST semantics",
+              "idempotency",
+              "data inclusion in URL vs body"
+            ],
+            "optionalConcepts": [
+              "caching behavior",
+              "authentication considerations"
+            ],
+            "majorMisconceptions": [
+              "Believing GET can modify server state",
+              "Confusing query parameters with request body"
+            ]
+          },
+          "normalizedText": "explain the difference between a get and a post request in http and give an example of when you would use each",
+          "hash": "469c33b5883071c0a0d3095966a0ecf1c4ff265e57aaeae500043927e562fcb5",
+          "askedAt": "2026-09-07T17:59:14.159Z"
+        },
+        {
+          "id": "903f8699-d74e-4784-8013-fb20c273f769",
+          "text": "What is the purpose of the HTTP status code 404 and how does a browser handle it?",
+          "order": 2,
+          "topic": "HTTP Status Codes",
+          "skill": "Web Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Evaluates knowledge of error handling and client response",
+          "rubric": {
+            "required": [
+              "meaning of 404",
+              "browser rendering of error pages"
+            ],
+            "optional": [
+              "custom 404 pages",
+              "server-side logging"
+            ],
+            "requiredConcepts": [
+              "meaning of 404",
+              "browser rendering of error pages"
+            ],
+            "optionalConcepts": [
+              "custom 404 pages",
+              "server-side logging"
+            ],
+            "majorMisconceptions": [
+              "404 indicates server is down",
+              "browser will automatically retry"
+            ]
+          },
+          "normalizedText": "what is the purpose of the http status code 404 and how does a browser handle it",
+          "hash": "4caac047ad44ec8bace846d7e70e9ffa389497b6b92a92f98d6019dc96ccf3ce",
+          "askedAt": "2026-09-07T18:01:15.813Z"
+        },
+        {
+          "id": "d152d509-bfe8-4fdb-88d2-dda73437bf44",
+          "text": "What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?",
+          "order": 3,
+          "topic": "Web Fundamentals",
+          "skill": "Web Development",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of client-side storage and session management.",
+          "rubric": {
+            "required": [
+              "cookie",
+              "client-side storage",
+              "session state"
+            ],
+            "optional": [
+              "HttpOnly flag",
+              "Secure flag",
+              "SameSite attribute"
+            ],
+            "requiredConcepts": [
+              "cookie",
+              "client-side storage",
+              "session state"
+            ],
+            "optionalConcepts": [
+              "HttpOnly flag",
+              "Secure flag",
+              "SameSite attribute"
+            ],
+            "majorMisconceptions": [
+              "Cookies are only for authentication",
+              "Cookies are stored on the server"
+            ]
+          },
+          "normalizedText": "what is a cookie how is it stored and how can it be used to maintain user session state across http requests",
+          "hash": "401e8335a50b0884234de6aa5f5fae417d5284d427c7dc5ecf661955fc082e06",
+          "askedAt": "2026-09-07T18:06:07.804Z"
+        }
+      ],
+      "askedQuestions": [
+        {
+          "id": "fd0b1101-4c7c-451b-aeab-c1eb315b88b2",
+          "text": "Explain the difference between a GET and a POST request in HTTP, and give an example of when you would use each.",
+          "order": 1,
+          "topic": "HTTP Methods",
+          "skill": "Web Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of HTTP request semantics and appropriate usage",
+          "rubric": {
+            "required": [
+              "GET vs POST semantics",
+              "idempotency",
+              "data inclusion in URL vs body"
+            ],
+            "optional": [
+              "caching behavior",
+              "authentication considerations"
+            ],
+            "requiredConcepts": [
+              "GET vs POST semantics",
+              "idempotency",
+              "data inclusion in URL vs body"
+            ],
+            "optionalConcepts": [
+              "caching behavior",
+              "authentication considerations"
+            ],
+            "majorMisconceptions": [
+              "Believing GET can modify server state",
+              "Confusing query parameters with request body"
+            ]
+          },
+          "normalizedText": "explain the difference between a get and a post request in http and give an example of when you would use each",
+          "hash": "469c33b5883071c0a0d3095966a0ecf1c4ff265e57aaeae500043927e562fcb5",
+          "askedAt": "2026-09-07T17:59:14.159Z"
+        },
+        {
+          "id": "903f8699-d74e-4784-8013-fb20c273f769",
+          "text": "What is the purpose of the HTTP status code 404 and how does a browser handle it?",
+          "order": 2,
+          "topic": "HTTP Status Codes",
+          "skill": "Web Fundamentals",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Evaluates knowledge of error handling and client response",
+          "rubric": {
+            "required": [
+              "meaning of 404",
+              "browser rendering of error pages"
+            ],
+            "optional": [
+              "custom 404 pages",
+              "server-side logging"
+            ],
+            "requiredConcepts": [
+              "meaning of 404",
+              "browser rendering of error pages"
+            ],
+            "optionalConcepts": [
+              "custom 404 pages",
+              "server-side logging"
+            ],
+            "majorMisconceptions": [
+              "404 indicates server is down",
+              "browser will automatically retry"
+            ]
+          },
+          "normalizedText": "what is the purpose of the http status code 404 and how does a browser handle it",
+          "hash": "4caac047ad44ec8bace846d7e70e9ffa389497b6b92a92f98d6019dc96ccf3ce",
+          "askedAt": "2026-09-07T18:01:15.813Z"
+        },
+        {
+          "id": "d152d509-bfe8-4fdb-88d2-dda73437bf44",
+          "text": "What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?",
+          "order": 3,
+          "topic": "Web Fundamentals",
+          "skill": "Web Development",
+          "difficulty": "beginner",
+          "type": "conceptual",
+          "intent": "Test understanding of client-side storage and session management.",
+          "rubric": {
+            "required": [
+              "cookie",
+              "client-side storage",
+              "session state"
+            ],
+            "optional": [
+              "HttpOnly flag",
+              "Secure flag",
+              "SameSite attribute"
+            ],
+            "requiredConcepts": [
+              "cookie",
+              "client-side storage",
+              "session state"
+            ],
+            "optionalConcepts": [
+              "HttpOnly flag",
+              "Secure flag",
+              "SameSite attribute"
+            ],
+            "majorMisconceptions": [
+              "Cookies are only for authentication",
+              "Cookies are stored on the server"
+            ]
+          },
+          "normalizedText": "what is a cookie how is it stored and how can it be used to maintain user session state across http requests",
+          "hash": "401e8335a50b0884234de6aa5f5fae417d5284d427c7dc5ecf661955fc082e06",
+          "askedAt": "2026-09-07T18:06:07.804Z"
+        }
+      ],
+      "answers": [
+        {
+          "questionId": "fd0b1101-4c7c-451b-aeab-c1eb315b88b2",
+          "questionText": "Explain the difference between a GET and a POST request in HTTP, and give an example of when you would use each.",
+          "answerText": "",
+          "timedOut": true,
+          "submittedAt": "2026-09-07T18:01:15.813Z",
+          "score": 0,
+          "strengths": [],
+          "weaknesses": [
+            "No attempt to answer the question"
+          ],
+          "reasoning_summary": "No meaningful answer was provided.",
+          "followUps": []
+        },
+        {
+          "questionId": "903f8699-d74e-4784-8013-fb20c273f769",
+          "questionText": "What is the purpose of the HTTP status code 404 and how does a browser handle it?",
+          "answerText": "404 means the browser search for the page but it is not available it then it shows 404 error and crash the webpage web page not found",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T18:06:06.362Z",
+          "score": 4,
+          "strengths": [
+            "identified that 404 indicates a missing page"
+          ],
+          "weaknesses": [
+            "incorrectly stated that the browser crashes"
+          ],
+          "reasoning_summary": "404 means the browser search for the page but it is not available it then it shows 404 error and crash the webpage web page not found",
+          "followUps": []
+        },
+        {
+          "questionId": "d152d509-bfe8-4fdb-88d2-dda73437bf44",
+          "questionText": "What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?",
+          "answerText": "okieeeee cookie is cookieee becusse the cookie cannot be post but can be cookiee ",
+          "timedOut": false,
+          "submittedAt": "2026-09-07T18:07:39.535Z",
+          "score": 0,
+          "strengths": [],
+          "weaknesses": [
+            "did not address required concepts"
+          ],
+          "reasoning_summary": "okieeeee cookie is cookieee becusse the cookie cannot be post but can be cookiee",
+          "followUps": [
+            {
+              "question": "What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?",
+              "answer": "cookiw cookiwwww cookieeeee",
+              "timedOut": false,
+              "score": 0,
+              "strengths": [],
+              "weaknesses": [
+                "did not address required concepts"
+              ],
+              "reasoning_summary": "cookiw cookiwwww cookieeeee"
+            }
+          ]
+        }
+      ],
+      "currentQuestionIndex": 2,
+      "currentFollowUpDepth": 2,
+      "createdAt": "2026-09-07T17:59:14.160Z",
+      "attemptNumber": 1
+    }
+  },
+  "conversations": {
+    "bbb8133a-8c66-4756-ba45-7d456eb84a97": [
+      {
+        "role": "user",
+        "content": "Question: \"What is the box model in CSS? Explain margin, border, padding, and content.\"\nAnswer: \"HELLO\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"follow_up\",\"message\":\"Thank you for your response. Could you please explain what the CSS box model is and describe the roles of margin, border, padding, and content?\",\"score\":2,\"reasoning_summary\":\"Answer did not address the question; no explanation provided.\",\"strengths\":[],\"weaknesses\":[\"No answer to the question\",\"Lack of explanation on CSS concepts\"],\"next_question\":\"What is the box model in CSS? Explain margin, border, padding, and content.\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is the box model in CSS? Explain margin, border, padding, and content.\"\nAnswer: \"In CSS, every HTML element is treated as a rectangular box. The CSS Box Model is the foundational layout system that governs how these boxes are sized, spaced, and structured on a webpage. [1] (https://www.geeksforgeeks.org/css/css-box-model/), [2] (https://www.youtube.com/watch?v=KCWFaZJx_Ig), [3] (https://www.codewithharry.com/tutorial/css-box-model), [4] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model)Think of it like a framed painting hanging on a museum wall. The painting itself is the content, the white matting around it is the padding, the wooden frame is the border, and the empty wall space keeping it away from other art pieces is the margin.\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"next_question\",\"message\":\"Thank you for the explanation. Let's move on to the next topic.\",\"score\":6,\"reasoning_summary\":\"The answer correctly identified the four components and used a helpful analogy, but it lacked detail about how each part affects element sizing and spacing (e.g., box-sizing, margin collapse, padding calculation).\",\"strengths\":[\"Clear analogy and identification of components\"],\"weaknesses\":[\"Missing details on sizing calculations and interactions\"],\"next_question\":\"Can you explain how the 'box-sizing' property changes the way width and height are calculated in the CSS box model?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"Can you explain how the 'box-sizing' property changes the way width and height are calculated in the CSS box model?\"\nAnswer: \"The box-sizing CSS property fundamentally changes how the total width and height of an element are calculated by shifting where padding and borders are added. By default, the CSS box model adds padding and borders outside the specified width and height, often making elements larger than expected. Changing this property allows you to force the padding and borders inside the defined dimensions instead. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing), [2] (https://www.youtube.com/watch?v=uOjdWSphLKw), [3] (https://www.geeksforgeeks.org/css/css-box-sizing-property/), [4] (https://www.w3schools.com/css/css3_box-sizing.asp)The property has two primary values that dictate this calculation:1. box-sizing: content-box (The Default)Under this default behavior, the width and height properties apply only to the content area of the element. Any padding or borders you add will increase the total rendered size of the element on the screen. [1] (https://www.youtube.com/watch?v=HdZHcFWcAd8&t=11), [2] (https://www.geeksforgeeks.org/css/css-box-sizing-property/), [3] (https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing)Formula:\\(\\text{Total\\ Width}=\\text{width}+\\text{left\\ padding}+\\text{right\\ padding}+\\text{left\\ border}+\\text{right\\ border}\\)Example: If you set an element to have a width of 200px, padding of 20px on all sides, and a 5px border:\\(\\text{Total\\ Width}=200\\text{px}+20\\text{px}+20\\text{px}+5\\text{px}+5\\text{px}=250\\text{px}\\) [1] (https://www.youtube.com/watch?v=IGRBjrInYRI&t=18), [2] (https://medium.com/@yuvaraj.io/lesson-10-understanding-the-css-box-model-box-sizing-81c758cc971c), [3] (https://www.w3schools.com/css/css3_box-sizing.asp)2. box-sizing: border-box (The Preferred Choice)When set to border-box, the specified width and height determine the entire visible size of the element. This means the content area automatically shrinks to absorb any padding or borders you apply. [1] (https://tympanus.net/codrops/css_reference/box-sizing/), [2] (https://www.cssmine.com/ebook/css3-box-sizing), [3] (https://www.youtube.com/watch?v=uOjdWSphLKw)Formula:\\(\\text{Total\\ Width}=\\text{specified\\ width}\\)\\(\\text{Content\\ Width}=\\text{specified\\ width}-(\\text{padding}+\\text{border})\\)Example: If you set an element to have a width of 200px, padding of 20px on all sides, and a 5px border:\\(\\text{Total\\ Width}=200\\text{px}\\)\\(\\text{Content\\ Width}=200\\text{px}-(20\\text{px}+20\\text{px}+5\\text{px}+5\\text{px})=150\\text{px}\\) [1] (https://medium.com/@yuvaraj.io/lesson-10-understanding-the-css-box-model-box-sizing-81c758cc971c), [2] (https://tympanus.net/codrops/css_reference/box-sizing/)Quick Comparison MatrixThe table below outlines how the choice of box-sizing influences calculation behavior:Property ValueWhat width / height setsWhere Padding is AddedWhere Border is AddedImpact on Layoutcontent-box (Default)Content area onlyOutside the widthOutside the widthHarder to calculate; elements expand and break grids easily.border-boxEntire visible boxInside the widthInside the widthHighly predictable; great for fluid layouts and percentages.As noted by GeeksforGeeks, using border-box “makes element sizing more predictable and simplifies layout design.”Because it removes the mental math of subtracting borders and paddings, most modern websites apply it globally using the universal selector: [1] (https://www.cssmine.com/ebook/css3-box-sizing), [2] (https://www.youtube.com/watch?v=uOjdWSphLKw)css*, *::before, *::after {\n  box-sizing: border-box;\n}\nUse code with caution.✅ Summary of Sizing BehaviorThe box-sizing property determines whether an element's declared width and height represent just its inner content (content-box) or its final visible footprint (border-box) including padding and borders. [1] (https://mimo.org/glossary/css/box-sizing), [2] (https://www.geeksforgeeks.org/css/css-box-sizing-property/)If you are trying to implement a specific layout, I can show you how to apply border-box globally or help you calculate exact pixel dimensions for a grid structure. Which option would you like to explore?\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"next_question\",\"message\":\"Thank you for the comprehensive explanation. Let's move on to the next topic.\",\"score\":9,\"reasoning_summary\":\"The answer accurately described the purpose of `box-sizing`, detailed both `content-box` and `border-box` with formulas, examples, and a comparison table. It included practical usage tips and references, demonstrating strong depth and clarity for a beginner-level interview.\",\"strengths\":[\"Clear, detailed explanation of both values\",\"Use of formulas and examples\",\"Practical advice on global application\"],\"weaknesses\":[\"Overly verbose for a brief interview response\",\"Some redundancy in citations\"],\"next_question\":\"What is CSS specificity and how does it affect which styles are applied to an element?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is CSS specificity and how does it affect which styles are applied to an element?\"\nAnswer: \"IDK\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"follow_up\",\"message\":\"Thank you for your response. Could you explain what CSS specificity is and how it determines which styles are applied to an element?\",\"score\":2,\"reasoning_summary\":\"Answer did not address the question; candidate admitted lack of knowledge. No explanation provided.\",\"strengths\":[],\"weaknesses\":[\"No answer\",\"Lack of understanding of CSS specificity\"],\"next_question\":\"What is CSS specificity and how does it affect which styles are applied to an element?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is CSS specificity and how does it affect which styles are applied to an element?\"\nAnswer: \"CSS specificity is the algorithm browsers use to determine which CSS property value is the most relevant to an HTML element when multiple conflicting rules target it. Think of it as a weighting or scoring system; the CSS declaration with the highest weight wins and gets applied to the element. [1] (https://www.w3schools.com/css/css_specificity.asp), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [3] (https://www.geeksforgeeks.org/css/css-specificity/)🧮 How Specificity is CalculatedThe browser calculates specificity using a three-column value system formatted as (ID, CLASS, TYPE). You count the number of selector components in each category to get the score: [1] (https://web.dev/learn/css/specificity), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Selector CategoryWhat it IncludesScore Value1. IDUnique identifiers like #header, #submit-btn(1, 0, 0)2. CLASSClasses (.nav), attributes ([type=\"text\"]), and pseudo-classes (:hover)(0, 1, 0)3. TYPEHTML elements (div, p) and pseudo-elements (::before)(0, 0, 1)⚠️ Note: The universal selector (*) and inherited styles add zero specificity (0, 0, 0). [1] (https://web.dev/learn/css/specificity), [2] (https://www.geeksforgeeks.org/css/css-specificity/)⚖️ The Hierarchy MatrixColumns are compared from left to right. A higher value in the ID column will always override any value in the CLASS or TYPE columns, no matter how many classes or types you add. [1] (https://www.greatfrontend.com/questions/quiz/what-is-css-selector-specificity-and-how-does-it-work)Here is how different selectors stack up from highest to lowest priority:text[ HIGHEST PRIORITY ]\n  ↳  Inline Styles       (e.g., style=\"color: red;\") -> Bypasses standard selector scoring\n  ↳  ID Selectors         (e.g., #my-id)              -> Score: (1, 0, 0)\n  ↳  Classes & Attributes (e.g., .my-class, [disabled])-> Score: (0, 1, 0)\n  ↳  Elements & Types     (e.g., div, p, span)        -> Score: (0, 0, 1)\n[ LOWEST PRIORITY ]\nUse code with caution.🔍 Practical ExamplesImagine you have a paragraph element in your HTML:html<p id=\"main-text\" class=\"highlight\">Hello World</p>\nUse code with caution.Depending on how you target it in your CSS, the browser resolves conflicts using specificity scores:p { color: red; }Score: (0, 0, 1) (one element)Result: Red (lowest priority) [1] (https://www.youtube.com/watch?v=dHwu_r8Ouq8&t=48)p.highlight { color: blue; }Score: (0, 1, 1) (one class, one element)Result: Blue (beats the single element) [1] (https://mimo.org/glossary/css/specificity)#main-text { color: green; }Score: (1, 0, 0) (one ID)Result: Green (wins completely because IDs override classes and elements) [1] (https://www.geeksforgeeks.org/css/css-specificity/), [2] (https://mimo.org/glossary/css/specificity), [3] (https://www.greatfrontend.com/questions/quiz/what-is-css-selector-specificity-and-how-does-it-work)⚡ Direct Overrides: Inline Styles and !importantThere are two major exceptions that alter standard stylesheet specificity behavior:Inline Styles: Writing CSS directly inside HTML (style=\"color: purple;\") takes precedence over any normal selector rule found in your external stylesheet.The !important Flag: If declarations from the same origin and cascade layer conflict and one property value has the !important flag set, the important declaration is applied no matter the specificity. It breaks the normal cascade hierarchy and should be used sparingly\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"next_question\",\"message\":\"Great explanation. Let's continue.\",\"score\":9,\"reasoning_summary\":\"The answer accurately described the specificity algorithm, provided clear scoring, examples, and noted special cases like inline styles and !important. The explanation was comprehensive and suitable for a beginner interview. Slight verbosity but overall strong.\",\"strengths\":[\"Clear definition of specificity and scoring system\",\"Detailed examples and hierarchy chart\",\"Mentioned inline styles and !important\"],\"weaknesses\":[\"A bit verbose; could be more concise for interview pace\"],\"next_question\":\"Can you explain how the CSS cascade determines the final style applied to an element, including the roles of importance, origin, and specificity?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What are the differences between var, let, and const in JavaScript?\"\nAnswer: \"The CSS cascade is the core algorithm browsers use to resolve conflicting style declarations for an HTML element. When multiple CSS rules target the same property on the same element, the cascade evaluates them through a strict, sequential hierarchy. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction), [2] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [3] (https://www.vedantu.com/computer-science/cascading-order)The browser filters all matching declarations and sorts them by checking factors in a precise order. The first factor that finds a clear \"winner\" determines the final style; subsequent factors are completely ignored. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction)The Waterfall of the CSS CascadeThe cascade evaluates rules according to this exact order of operations:[ All Matching Declarations ]\n              │\n              ▼\n   1. Origin & Importance  ──( Tie? )──► [ 2. Cascade Layers ]\n                                                    │\n                                                 ( Tie? )\n                                                    │\n                                                    ▼\n   [ 4. Source Order ] ◄──( Tie? )─── [ 3. Specificity ]\n              │\n              ▼\n    [ Winning Style Applied ]\n1. Origin and ImportanceThe highest-weighted factor in the cascade combines where the CSS came from (origin) and how critical it is (importance, such as using !important). [1] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)There are three primary Origins: [1] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544), [2] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36)User Agent (Browser Defaults): The basic styles built into the browser (e.g., making links blue and <h1> text large).User Styles: Custom settings or extensions managed by the site visitor (e.g., custom font size overrides for accessibility).Author Styles: The styles written by you, the web developer. [1] (https://web.dev/learn/css/the-cascade), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544), [3] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36)The order of specificity of these origins, from least specific, to most specific is as follows: User agent base styles... Local user styles... Authored CSS... Authored ! important... Local user styles ! important... User agent ! important. -- [web.dev].When you factor in !important, the hierarchy changes drastically because important declarations reverse the normal precedence to protect accessibility and user control: [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)PrecedenceOrigin & Importance LevelDescription1 (Highest)User Agent !importantBrowser-enforced system overrides.2User !importantUser-configured requirements (e.g., high-contrast text).3Author !importantDeveloper overrides meant to force a style.4Author (Normal)Your regular CSS files, <style> tags, and inline styles.5User (Normal)Standard preferences set by a browser user.6 (Lowest)User Agent (Normal)Default browser styles.2. Cascade Layers (@layer)If declarations share the exact same origin and importance, the browser looks at Cascade Layers. Introduced to let developers manage architecture without relying heavily on specificity hacks, @layer rules sort styles based on when layers are declared. [1] (https://www.lullabot.com/articles/introduction-css-cascade-layers), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)For Normal styles: Later-defined layers beat earlier layers, and unlayered styles always override layered styles.For !important styles: The logic reverses—an important style inside an earlier layer will override an important style in a later layer or an unlayered important style. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)3. SpecificityIf conflicting rules are still tied (meaning they come from the exact same origin, importance level, and cascade layer), the browser calculates Specificity. Specificity is a weight calculated entirely from the structure of the CSS selector. [1] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/), [2] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Think of it as a four-part score (Inline, ID, Class, Type): [1] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4)Inline Styles (1,0,0,0): Applied directly to the HTML tag via the style=\"...\" attribute.IDs (0,1,0,0): Selectors targeting an element by its ID (e.g., #header).Classes, Attributes, and Pseudo-classes (0,0,1,0): Selectors like .button, [type=\"text\"], or :hover.Elements (Types) and Pseudo-elements (0,0,0,1): Standard HTML tags like div, p, h1, or ::before. [1] (https://www.linkedin.com/pulse/basics-advanced-concepts-css-cascade-hardeep-kaur-gill-ssvwe), [2] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [3] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)Note: The universal selector (*), combinators (+, >, ~), and the pseudo-class :not() add zero points to specificity.Because these scores operate in rigid columns, no number of classes can ever outweigh a single ID. For example, a selector with one ID (0,1,0,0) beats a selector with twelve classes (0,0,12,0). [1] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)4. Source OrderIf the origin, importance, cascade layers, and specificity scores are all perfectly identical, the browser falls back on the simplest rule of all: Source Order. [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)When conflicting rules have equal specificity, the one that appears last in the CSS will be applied, effectively overwriting previous rules. -- Core CSS Mastery 6.1 Video.Because stylesheets are read from top to bottom, the last declaration written wins. [1] (https://www.youtube.com/watch?v=cPBT86_cLv4), [2] (https://www.youtube.com/watch?v=8dumjipAW7E&t=1)A Real-World ExampleImagine this HTML and CSS:html<button id=\"submit-btn\" class=\"btn primary\">Click Me</button>\nUse code with caution.css/* Rule A */\n.btn { background-color: blue; } \n\n/* Rule B */\n#submit-btn { background-color: red; } \n\n/* Rule C */\nbutton { background-color: green; } \nUse code with caution.Which color gets applied?Origin/Importance: All three are normal author styles (Tie). [1] (https://www.youtube.com/watch?v=TjMlfWpw7E0&t=36), [2] (https://www.youtube.com/watch?v=WDsih3mqfws&t=544)Cascade Layers: None are layered (Tie). [1] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)Specificity:Rule A: One class = (0,0,1,0)Rule B: One ID = (0,1,0,0)Rule C: One element = (0,0,0,1) [1] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/)Rule B wins because its ID selector has a much higher specificity weight than the class or element selectors, making the button red. The fact that Rule C comes last in the file does not matter because the tie was already broken by specificity. [1] (https://www.youtube.com/watch?v=8dumjipAW7E&t=1), [2] (https://www.geeksforgeeks.org/css/what-does-the-cascading-portion-of-css-means/), [3] (https://medium.com/@ksathyareddy7/what-does-cascading-mean-in-css-with-specificity-explained-cd999c8b5de4), [4] (https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity)\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"follow_up\",\"message\":\"Thanks for your response. Could you explain the differences between var, let, and const in JavaScript?\",\"score\":2,\"reasoning_summary\":\"Candidate did not address the question, providing unrelated information about CSS cascade. The answer is fundamentally wrong for the asked topic.\",\"strengths\":[],\"weaknesses\":[\"No answer to the asked question\",\"Wrong topic discussed\"],\"next_question\":\"Can you explain the differences between var, let, and const in JavaScript?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"Can you explain the differences between var, let, and const in JavaScript?\"\nAnswer: \"In JavaScript, var, let, and const are keywords used to declare variables, but they differ significantly in scope, reassignment/redeclaration rules, and hoisting behavior. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [2] (https://www.youtube.com/watch?v=xI1RzJNd9IU&t=1)Quick ComparisonFeaturevarletconstScopeFunction / GlobalBlock { }Block { }Can be Reassigned?YesYesNoCan be Redeclared?YesNoNoHoisting BehaviorInitialized as undefinedHoisted, but uninitialized (TDZ)Hoisted, but uninitialized (TDZ)Initial Value Required?NoNoYesCore Differences Explained1. Scope (Where the variable lives)var is function-scoped. This means a variable declared with var is accessible anywhere within the function (or globally if declared outside a function), even inside blocks like if statements or loops. — [Brainly].let and const are block-scoped. They only exist inside the immediate curly braces { } where they are defined, such as an if statement or a for loop. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)javascriptif (true) {\n    var functionScoped = \"I leak outside!\";\n    let blockScoped = \"I am trapped here!\";\n}\nconsole.log(functionScoped); // Logs: \"I leak outside!\"\nconsole.log(blockScoped);    // ReferenceError: blockScoped is not defined\nUse code with caution.2. Reassignment and Redeclarationvar is highly flexible but risky. Var is function-scoped and can be both re-declared and updated, making it the more flexible, yet potentially riskier option... — [Scaler Topics].let can be reassigned but not redeclared within the same scope. This prevents you from accidentally rewriting an existing variable name. [1] (https://www.youtube.com/watch?v=9WIJQDvt4Us&t=34), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)const is strictly immutable to assignment. It can neither be updated nor redeclared. However, a common point of confusion is that objects and arrays declared with const can still have their internal properties or elements mutated. [1] (https://www.explainthis.io/en/swe/js-var-let-const-in-javascript), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)javascriptconst user = { name: \"Alice\" };\nuser.name = \"Bob\"; // This works fine! The object mutated.\nuser = { name: \"Charlie\" }; // TypeError: Assignment to constant variable.\nUse code with caution.3. Hoisting and the Temporal Dead Zone (TDZ)All three keywords are hoisted (lifted to the top of their scope during execution), but they handle initialization differently: [1] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)var is hoisted and immediately initialized with a default value of undefined. You can access it before its actual line of declaration without throwing a crash. [1] (https://brainly.in/question/62257011), [2] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [3] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)let and const are hoisted but remain uninitialized. They sit in a Temporal Dead Zone (TDZ) from the start of the block until the execution reaches the line they are declared. Accessing them early results in a ReferenceError. [1] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/), [2] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const)Modern Best PracticesIt is recommended to use const over let by default, especially for variables whose values should not change... You should only use let when you specifically need to reassign a variable...— [YouTube/Programming Tutorial].Use const by default. This keeps your code predictable and safe from accidental overrides.Use let only when you know a value must change, such as counters in a loop or toggle switches.Avoid var entirely in modern development, as its lax scoping rules tend to introduce silent bugs. [1] (https://www.youtube.com/watch?v=9WIJQDvt4Us&t=34), [2] (https://www.greatfrontend.com/questions/quiz/what-are-the-differences-between-variables-created-using-let-var-or-const), [3] (https://www.geeksforgeeks.org/javascript/difference-between-var-let-and-const-keywords-in-javascript/)\n\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"next_question\",\"message\":\"Excellent explanation. Let's move on.\",\"score\":9,\"reasoning_summary\":\"Candidate provided a thorough, accurate, and well-structured answer covering scope, reassignment, redeclaration, hoisting, TDZ, and const immutability, with clear examples. The response was slightly verbose but fully addressed the question.\",\"strengths\":[\"Comprehensive coverage of var, let, const differences\",\"Clear examples and code snippets\",\"Accurate explanation of hoisting and TDZ\"],\"weaknesses\":[\"Some repetition and excessive external links\"],\"next_question\":\"Can you explain how event delegation works in JavaScript?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"Can you explain how event delegation works in JavaScript?\"\nAnswer: \"Event delegation in JavaScript is a design pattern where you attach a single event listener to a parent element to manage events for multiple child elements. [1] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [2] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)Instead of adding separate event listeners to every single child, the parent element \"listens\" for events that travel up the DOM tree. This relies entirely on a mechanism known as event bubbling. [1] (https://www.youtube.com/watch?v=aZ3JWv0ofuA), [2] (https://namastedev.com/blog/understanding-javascript-event-delegation/), [3] (https://dev.to/thesanjeevsharma/event-delegation-pattern-42m9), [4] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)1. The Core Concept: Event BubblingWhen an event (like a click) happens on an element, it doesn't just stay there. The event goes through three phases: [1] (https://rahultomar092.medium.com/event-delegation-in-react-4e0083c6012e)Capturing phase: The event moves down from the root window to the target element.Target phase: The event fires on the actual element you clicked.Bubbling phase: The event travels back up from the target element, through its parents, all the way to the root of the document. [1] (https://www.linkedin.com/pulse/mastering-event-delegation-javascript-comprehensive-guide-aman-jha-tqjec), [2] (https://rahultomar092.medium.com/event-delegation-in-react-4e0083c6012e)“Event delegation is a pattern based on event bubbling, where an event on an element propagates to its parent and ancestors up to the root element.” -- [YouTube].Because the event always travels up to the parent, the parent can intercept it and act on it. [1] (https://www.greatfrontend.com/questions/quiz/explain-event-delegation), [2] (https://namastedev.com/blog/understanding-javascript-event-delegation/)2. Code ExampleImagine a navigation or list structure where clicking an item does something. [1] (https://medium.com/typeofnan/front-end-javascript-interview-question-what-is-event-delegation-e891bee81d7f), [2] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en)html<ul id=\"parent-list\">\n  <li class=\"item\">Item 1</li>\n  <li class=\"item\">Item 2</li>\n  <li class=\"item\">Item 3</li>\n</ul>\nUse code with caution.Without Event Delegation (Inefficient)You would have to loop through every <li> and attach a listener. If you have 1,000 items, you create 1,000 listeners. [1] (https://javascript.plainenglish.io/mastering-event-delegation-for-large-scale-javascript-applications-fd2b52c06afd), [2] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [3] (https://medium.com/typeofnan/front-end-javascript-interview-question-what-is-event-delegation-e891bee81d7f)javascript// Creates many identical listener functions in memory\ndocument.querySelectorAll('.item').forEach(item => {\n  item.addEventListener('click', () => console.log('Clicked!'));\n});\nUse code with caution.With Event Delegation (Efficient)You attach just one listener to the <ul> element. Inside the function, you use event.target to pinpoint exactly which child was clicked. [1] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en), [2] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [3] (https://javascript.plainenglish.io/mastering-event-delegation-for-large-scale-javascript-applications-fd2b52c06afd)javascriptconst parent = document.querySelector('#parent-list');\n\nparent.addEventListener('click', function(event) {\n  // Check if the clicked element matches the child we care about\n  if (event.target.matches('.item')) {\n    console.log(`You clicked: ${event.target.innerText}`);\n  }\n});\nUse code with caution.3. Key BenefitsMassive Memory Savings: Fewer event listeners mean less memory overhead, which prevents application lag.Handles Dynamic Elements Automatically: If you add a new <li> to the list using JavaScript after the page loads, you don't need to bind a new event listener to it. The single parent listener naturally catches the event as it bubbles up.Cleaner Code: You write fewer setup functions and need fewer lines of DOM manipulation code. [1] (https://www.youtube.com/watch?v=cOoP8-NPLSo), [2] (https://www.youtube.com/watch?v=3KJI1WZGDrg&t=2), [3] (https://www.geeksforgeeks.org/javascript/event-delegation-in-javascript/), [4] (https://www.youtube.com/watch?v=VDMWWPnrbkY&vl=en), [5] (https://codefinity.com/blog/Event-Delegation-in-JavaScript), [6] (https://www.youtube.com/watch?v=aZ3JWv0ofuA), [7] (https://www.freecodecamp.org/news/event-delegation-javascript/)4. Limitations to Keep in MindNot All Events Bubble: Certain events like focus, blur, mouseenter, and mouseleave do not propagate up the DOM tree and therefore cannot be delegated natively.CPU Overhead: If your event listener is attached high up (like the document level) and you are tracking a frequent event like mousemove, checking event.target.matches() constantly can slightly lower performance\n\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"next_question\",\"message\":\"Great explanation. Let's move on.\",\"score\":9,\"reasoning_summary\":\"The candidate provided a clear, detailed description of event delegation, covering the core concept, event bubbling phases, code examples, benefits, and limitations. The answer is comprehensive and accurate, fitting the expected depth for a beginner-level interview.\",\"strengths\":[\"Comprehensive coverage of event delegation and event phases\",\"Clear code examples and practical benefits\",\"Mentioned limitations and non-bubbling events\"],\"weaknesses\":[\"Some repetition and extensive link references, but overall acceptable\"],\"next_question\":\"What is the purpose of the 'use strict' directive in JavaScript?\"}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is the purpose of the 'use strict' directive in JavaScript?\"\nAnswer: \"The purpose of the 'use strict' directive in JavaScript is to opt into \"strict mode,\" a restricted variant of the language that enforces stricter parsing and error handling. Introduced in ECMAScript 5 (ES5), it is designed to eliminate silent errors by turning them into runtime or syntax exceptions, making your code safer, cleaner, and easier to optimize. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), [2] (https://www.greatfrontend.com/questions/quiz/what-is-use-strict-what-are-the-advantages-and-disadvantages-to-using-it), [3] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219), [4] (https://www.geeksforgeeks.org/javascript/javascript-strict-mode/)“Strict mode makes several changes to normal JavaScript semantics: Eliminates some JavaScript silent errors by changing them to throw errors.” -- [MDN Web Docs].Key Behavioral ChangesStrict mode alters traditional JavaScript (\"sloppy mode\") behaviors in several critical areas: [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)Prevents Undeclared Variables: In normal JavaScript, assigning a value to an un-declared variable automatically creates a global variable. Strict mode throws a ReferenceError instead. [1] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Fixes this Keyword Behavior: In a standard function, if this is not defined by the context, it defaults to the global object (window in browsers). In strict mode, it remains undefined. [1] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219)Disallows Duplicate Parameters: You cannot name two function parameters the same thing (e.g., function doSomething(x, x) {} will throw an error). [1] (https://sentry.io/answers/javascript-use-strict/), [2] (https://www.youtube.com/watch?v=fEXOpZyyhwU&t=219)Protects Read-Only Properties: Attempting to write to a non-writable property, a getter-only property, or a non-extensible object will throw a TypeError rather than failing silently. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), [2] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Secures Future Syntax: It reserves extra keywords (like interface, protected, static) so your code won't break when future JavaScript features roll out. [1] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)How to Apply ItYou can use the directive in two scopes, by placing the literal expression at the very top of your file or function block: [1] (https://www.youtube.com/watch?v=rbPKM4EkrGU&t=7), [2] (https://www.youtube.com/watch?v=_z_C1FUXXmY&t=74)Global Scope: Place it at the first line of your JavaScript file to enforce strict mode across the entire script.Local Scope: Place it at the first line inside a function body to isolate strict rules solely to that function's scope. [1] (https://sentry.io/answers/javascript-use-strict/), [2] (https://www.youtube.com/watch?v=rbPKM4EkrGU&t=7)\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\"action\":\"finish\",\"message\":\"Thank you for your detailed answers. Good job!\",\"score\":9,\"reasoning_summary\":\"Candidate provided a comprehensive, accurate explanation of 'use strict', covering its purpose, key behavioral changes, and application. The response is well-structured and demonstrates strong understanding, fitting the expectations for a beginner-level interview.\",\"strengths\":[\"Clear description of strict mode purpose and benefits\",\"Detailed list of behavioral changes\",\"Explanation of scope application\"],\"weaknesses\":[\"Includes many external links; could be more concise\"],\"next_question\":\"\"}"
+      }
+    ],
+    "402a4567-4a84-4595-92c2-5d188494a0b7": [
+      {
+        "role": "user",
+        "content": "Question: \"What is the purpose of the HTTP status code 404 and how does a browser handle it?\"\nAnswer: \"404 means the browser search for the page but it is not available it then it shows 404 error and crash the webpage web page not found\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\n  \"action\": \"next_question\",\n  \"message\": \"Thank you for your response. Let's move on to the next question.\",\n  \"meaningful_attempt\": true,\n  \"topic_relevant\": true,\n  \"directly_answers\": true,\n  \"topic_relevance\": 2,\n  \"technical_correctness\": 2,\n  \"completeness\": 1,\n  \"explanation\": 1,\n  \"clarity\": 1,\n  \"required_concepts_covered\": [\"meaning of 404\", \"browser rendering of error pages\"],\n  \"required_concepts_missing\": [],\n  \"technical_misconceptions\": [\"browser crashes on 404\"],\n  \"evidence\": \"404 means the browser search for the page but it is not available it then it shows 404 error and crash the webpage web page not found\",\n  \"strengths\": [\"identified that 404 indicates a missing page\"],\n  \"weaknesses\": [\"incorrectly stated that the browser crashes\"],\n  \"next_question\": \"Can you explain the difference between GET and POST requests in HTTP?\"\n}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?\"\nAnswer: \"okieeeee cookie is cookieee becusse the cookie cannot be post but can be cookiee \""
+      },
+      {
+        "role": "assistant",
+        "content": "{\n  \"action\": \"follow_up\",\n  \"message\": \"I appreciate your effort. Let's clarify the concept of cookies and how they help maintain session state.\",\n  \"meaningful_attempt\": false,\n  \"topic_relevant\": false,\n  \"directly_answers\": false,\n  \"topic_relevance\": 0,\n  \"technical_correctness\": 0,\n  \"completeness\": 0,\n  \"explanation\": 0,\n  \"clarity\": 0,\n  \"required_concepts_covered\": [],\n  \"required_concepts_missing\": [\"cookie\", \"client-side storage\", \"session state\"],\n  \"technical_misconceptions\": [],\n  \"evidence\": \"okieeeee cookie is cookieee becusse the cookie cannot be post but can be cookiee\",\n  \"strengths\": [],\n  \"weaknesses\": [\"did not address required concepts\"],\n  \"next_question\": \"What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?\"\n}"
+      },
+      {
+        "role": "user",
+        "content": "Question: \"What is a cookie, how is it stored, and how can it be used to maintain user session state across HTTP requests?\"\nAnswer: \"cookiw cookiwwww cookieeeee\""
+      },
+      {
+        "role": "assistant",
+        "content": "{\n  \"action\": \"follow_up\",\n  \"message\": \"I see you’re still working through the concept. Let’s try again: could you explain what a cookie is, how it is stored, and how it can be used to maintain session state across HTTP requests?\",\n  \"meaningful_attempt\": false,\n  \"topic_relevant\": false,\n  \"directly_answers\": false,\n  \"topic_relevance\": 0,\n  \"technical_correctness\": 0,\n  \"completeness\": 0,\n  \"explanation\": 0,\n  \"clarity\": 0,\n  \"required_concepts_covered\": [],\n  \"required_concepts_missing\": [\"cookie\", \"client-side storage\", \"session state\"],\n  \"technical_misconceptions\": [],\n  \"evidence\": \"cookiw cookiwwww cookieeeee\",\n  \"strengths\": [],\n  \"weaknesses\": [\"did not address required concepts\"],\n  \"next_question\": \"Could you explain what a cookie is, how it is stored, and how it can be used to maintain session state across HTTP requests?\"\n}"
+      }
+    ]
+  }
+}
