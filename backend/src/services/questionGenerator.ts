@@ -158,6 +158,8 @@ export async function generateCandidateQuestions(
       }
       throw new Error('Groq returned empty questions array');
     } catch (err: any) {
+      // No AI key: retrying cannot help, so fail fast with the friendly message.
+      if (err?.category === 'ai_disabled') throw err;
       lastErrorMessage = err?.devMessage || err?.userMessage || err?.message || String(err);
       console.warn(`[QuestionGenerator] Attempt ${attempt}/${maxAttempts} failed:`, lastErrorMessage);
       if (attempt < maxAttempts) {

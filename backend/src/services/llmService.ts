@@ -11,6 +11,7 @@ dotenv.config({ path: path.join(__dirname, "../../.env") });
 dotenv.config();
 
 export type LLMErrorCategory =
+  | "ai_disabled"
   | "quota_exceeded"
   | "rate_limit"
   | "auth_error"
@@ -32,13 +33,40 @@ export interface ClassifiedLLMError {
 
 let client: OpenAI | null = null;
 
+export const AI_DISABLED_MESSAGE =
+  "AI is switched off on this demo. Starting an interview and scoring answers need AI, so they are unavailable right now. Everything else still works.";
+
+/** True when an AI provider key is configured. */
+export function isAIEnabled(): boolean {
+  const apiKey = process.env.GROQ_API_KEY;
+  return !!apiKey && apiKey !== "GROQ_API_KEY" && apiKey !== "your_groq_api_key_here";
+}
+
+export function aiDisabledError(): ClassifiedLLMError {
+  return {
+    category: "ai_disabled",
+    statusCode: 503,
+    providerCode: "ai_disabled",
+    retryable: false,
+    userMessage: AI_DISABLED_MESSAGE,
+    devMessage: "GROQ_API_KEY is not configured; AI calls are disabled.",
+  };
+}
+
+function isClassified(err: unknown): err is ClassifiedLLMError {
+  return (
+    typeof err === "object" &&
+    err !== null &&
+    typeof (err as ClassifiedLLMError).category === "string" &&
+    typeof (err as ClassifiedLLMError).userMessage === "string"
+  );
+}
+
 export function getLLMClient(): OpenAI {
   if (!client) {
     const apiKey = process.env.GROQ_API_KEY;
-    if (!apiKey || apiKey === "GROQ_API_KEY") {
-      throw new Error(
-        "GROQ_API_KEY is not configured. Please set it in the .env file.",
-      );
+    if (!isAIEnabled() || !apiKey) {
+      throw aiDisabledError();
     }
     client = new OpenAI({
       apiKey,
@@ -53,6 +81,9 @@ export function resetLLMClient(): void {
 }
 
 export function classifyLLMError(err: unknown): ClassifiedLLMError {
+  if (!isAIEnabled()) return aiDisabledError();
+  if (isClassified(err) && err.category === "ai_disabled") return err;
+
   let status = 500;
   let code: string | undefined = undefined;
   let type: string | undefined = undefined;

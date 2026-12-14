@@ -1,3 +1,4 @@
+import axios from "axios";
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { createInterview, checkHealth } from "../api";
@@ -115,10 +116,14 @@ export default function HomePage() {
       );
       navigate(`/interview/${session.id}`);
     } catch (e: unknown) {
+      const serverMessage = axios.isAxiosError(e)
+        ? (e.response?.data as { error?: string } | undefined)?.error
+        : undefined;
       setError(
-        e instanceof Error
-          ? e.message
-          : "Failed to create interview. Is the backend running?",
+        serverMessage ||
+          (e instanceof Error
+            ? e.message
+            : "Failed to create interview. Is the backend running?"),
       );
     } finally {
       setLoading(false);
@@ -163,10 +168,11 @@ export default function HomePage() {
       {apiOk === false && (
         <div className="alert alert-warning animate-fade mb-3">
           <AlertCircle size={18} />
-          Groq API key not configured. Open <code>backend/.env</code> and set{" "}
-          <code>GROQ_API_KEY</code>.OpenAI API key not configured. Open{" "}
-          <code>backend/.env</code> and set <code>OPENAI_API_KEY</code>.
-          <span></span>
+          <span>
+            AI is switched off on this demo, so new interviews cannot start
+            right now. To turn it on, set <code>GROQ_API_KEY</code> for the
+            backend.
+          </span>
         </div>
       )}
 

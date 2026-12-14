@@ -130,7 +130,7 @@ async function runTests() {
 
   // Simulate an error occurring during evaluation
   // Under the new code, updateSession is never called if stream or parse throws
-  const sessionAfterFailure = getSession(testSession.id);
+  const sessionAfterFailure = await getSession(testSession.id);
   assert.strictEqual(sessionAfterFailure?.currentQuestionIndex, initialIndex);
   assert.strictEqual(sessionAfterFailure?.answers.length, initialAnswersLen);
   console.log('  ✓ Session state (question index, answers) is strictly preserved on evaluation failure');

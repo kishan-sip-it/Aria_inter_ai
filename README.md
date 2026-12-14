@@ -2,13 +2,22 @@
 
 A production-grade AI technical interview simulator built with React + Node.js + GPT-4o.
 
+**Live demo:** https://aria-inter-ai.vercel.app (AI is switched off on the demo until a `GROQ_API_KEY` is set)
+
+## Deploying on Vercel
+
+The repo root deploys as one Vercel project (see `vercel.json`): the Vite frontend is served as static files and the Express backend runs as a Vercel Function at `api/index.js`.
+
+- `DATABASE_URL` — Postgres (Neon) for sessions. Tables are created on first use. Without it, the backend uses `data/interviews.json` (local dev only; Vercel's filesystem is read-only).
+- `GROQ_API_KEY` — enables the AI interviewer. Without it the app still loads, and AI actions return "AI is switched off on this demo".
+
 ## Quick Start
 
-### 1. Set your OpenAI API Key
+### 1. Set your Groq API Key
 
 ```bash
 # backend/.env
-OPENAI_API_KEY=sk-your-key-here
+GROQ_API_KEY=your-groq-key-here
 ```
 
 ### 2. Start Backend

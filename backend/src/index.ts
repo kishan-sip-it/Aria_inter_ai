@@ -3,6 +3,8 @@ import cors from "cors";
 import dotenv from "dotenv";
 import path from "path";
 import interviewRoutes from "./routes/interviews";
+import { isAIEnabled } from "./services/llmService";
+import { dbPing } from "./db";
 
 dotenv.config({ path: path.join(__dirname, "../.env") });
 dotenv.config();
@@ -25,15 +27,20 @@ app.use(
 app.use(express.json({ limit: "10mb" }));
 
 // Health check
-app.get("/api/health", (_req, res) => {
-  res.json({
-    status: "ok",
+app.get("/api/health", async (_req, res) => {
+  let storage = "unavailable";
+  try {
+    storage = await dbPing();
+  } catch (err) {
+    console.error("Storage health check failed:", err);
+  }
+  res.status(storage === "unavailable" ? 503 : 200).json({
+    status: storage === "unavailable" ? "degraded" : "ok",
     environment: NODE_ENV,
     timestamp: new Date().toISOString(),
-    apiKeyConfigured: !!(
-      process.env.GROQ_API_KEY &&
-      process.env.GROQ_API_KEY !== "your_groq_api_key_here"
-    ),
+    apiKeyConfigured: isAIEnabled(),
+    aiEnabled: isAIEnabled(),
+    storage,
   });
 });
 
@@ -45,9 +52,13 @@ app.use(
     err: Error,
     _req: express.Request,
     res: express.Response,
-    _next: express.NextFunction,
+    next: express.NextFunction,
   ) => {
     console.error("Unhandled error:", err);
+    if (res.headersSent) {
+      next(err);
+      return;
+    }
     res.status(500).json({
       error: "Internal server error",
       ...(NODE_ENV === "development" ? { details: err.message } : {}),
@@ -55,7 +66,8 @@ app.use(
   },
 );
 
-if (process.env.NODE_ENV !== "test") {
+// On Vercel the app is served by api/index.ts, so it must not listen on a port.
+if (process.env.NODE_ENV !== "test" && !process.env.VERCEL) {
   app.listen(PORT, () => {
     console.log(
       `🚀 AI Interview Backend running on http://localhost:${PORT} [${NODE_ENV}]`,

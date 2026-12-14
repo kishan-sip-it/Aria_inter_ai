@@ -9,7 +9,7 @@ import {
 } from '../types';
 import { v4 as uuidv4 } from 'uuid';
 import { generateFirstInterviewQuestion, generateScorecardSummary } from './interviewService';
-import { dbGet, dbSet, dbGetConversation, dbAppendConversation, dbFind } from '../db';
+import { dbGet, dbSet, dbGetConversation, dbAppendConversation, dbFindFamily } from '../db';
 
 export async function createSession(
   role: JobRole,
@@ -37,31 +37,31 @@ export async function createSession(
     attemptNumber: 1,
   };
 
-  dbSet(session);
+  await dbSet(session);
   return session;
 }
 
-export function getSession(id: string): InterviewSession | null {
+export async function getSession(id: string): Promise<InterviewSession | null> {
   return dbGet(id);
 }
 
-export function getConversationHistory(id: string): ConversationMessage[] {
+export async function getConversationHistory(id: string): Promise<ConversationMessage[]> {
   return dbGetConversation(id);
 }
 
-export function updateSession(id: string, updates: Partial<InterviewSession>): void {
-  const session = dbGet(id);
+export async function updateSession(id: string, updates: Partial<InterviewSession>): Promise<void> {
+  const session = await dbGet(id);
   if (!session) return;
   const updated = { ...session, ...updates };
-  dbSet(updated);
+  await dbSet(updated);
 }
 
-export function appendConversationMessage(id: string, message: ConversationMessage): void {
-  dbAppendConversation(id, message);
+export async function appendConversationMessage(id: string, message: ConversationMessage): Promise<void> {
+  await dbAppendConversation(id, message);
 }
 
 export async function finalizeSession(sessionId: string): Promise<Scorecard> {
-  const session = getSession(sessionId);
+  const session = await getSession(sessionId);
   if (!session) throw new Error('Session not found');
 
   const questionBreakdown: QuestionScore[] = session.answers.map((answer: Answer, idx: number) => ({
@@ -98,7 +98,7 @@ export async function finalizeSession(sessionId: string): Promise<Scorecard> {
     attemptNumber: session.attemptNumber,
   };
 
-  updateSession(sessionId, {
+  await updateSession(sessionId, {
     status: 'completed',
     completedAt: new Date().toISOString(),
     scorecard,
@@ -107,8 +107,8 @@ export async function finalizeSession(sessionId: string): Promise<Scorecard> {
   return scorecard;
 }
 
-export function createRetrySession(originalId: string): InterviewSession {
-  const original = getSession(originalId);
+export async function createRetrySession(originalId: string): Promise<InterviewSession> {
+  const original = await getSession(originalId);
   if (!original) throw new Error('Original session not found');
 
   const rootId = original.originalSessionId || originalId;
@@ -117,7 +117,7 @@ export function createRetrySession(originalId: string): InterviewSession {
   const now = new Date().toISOString();
 
   // Find latest attempt number for this root
-  const allRelated = dbFind(s => s.id === rootId || s.originalSessionId === rootId);
+  const allRelated = await dbFindFamily(rootId);
   const maxAttempt = Math.max(...allRelated.map(s => s.attemptNumber), 0);
 
   const session: InterviewSession = {
@@ -137,16 +137,16 @@ export function createRetrySession(originalId: string): InterviewSession {
     originalSessionId: rootId,
   };
 
-  dbSet(session);
+  await dbSet(session);
   return session;
 }
 
-export function getAllAttempts(sessionId: string): InterviewSession[] {
-  const session = getSession(sessionId);
+export async function getAllAttempts(sessionId: string): Promise<InterviewSession[]> {
+  const session = await getSession(sessionId);
   if (!session) return [];
 
   const rootId = session.originalSessionId || sessionId;
 
-  const allRelated = dbFind(s => s.id === rootId || s.originalSessionId === rootId);
+  const allRelated = await dbFindFamily(rootId);
   return allRelated.sort((a, b) => a.attemptNumber - b.attemptNumber);
 }
