@@ -1,4 +1,4 @@
-import { Router, Request, Response } from 'express';
+import { Router, Request, Response, RequestHandler } from 'express';
 import { z } from 'zod';
 import {
   createSession,
@@ -26,6 +26,19 @@ import { generatePDF } from '../services/pdfService';
 import { Answer, FollowUp } from '../types';
 
 const router = Router();
+
+// Express 4 does not catch rejected promises from async handlers.
+// Forward them to the global error handler instead of leaving the request hanging.
+for (const method of ['get', 'post'] as const) {
+  const original = router[method].bind(router) as (path: string, ...handlers: RequestHandler[]) => Router;
+  (router as unknown as Record<string, unknown>)[method] = (path: string, ...handlers: RequestHandler[]) =>
+    original(
+      path,
+      ...handlers.map(
+        (h): RequestHandler => (req, res, next) => Promise.resolve(h(req, res, next)).catch(next),
+      ),
+    );
+}
 
 // In-memory concurrency lock to guarantee at-most-one active evaluation request per session
 export const activeSessionLocks = new Set<string>();
@@ -65,8 +78,8 @@ router.post('/', async (req: Request, res: Response): Promise<void> => {
 });
 
 // GET /api/interviews/:id — get session (PURE READ: Never triggers question generation)
-router.get('/:id', (req: Request, res: Response): void => {
-  const session = getSession(req.params.id);
+router.get('/:id', async (req: Request, res: Response): Promise<void> => {
+  const session = await getSession(req.params.id);
   if (!session) {
     res.status(404).json({ error: 'Session not found' });
     return;
@@ -95,7 +108,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
 
   req.on('close', releaseLock);
 
-  const session = getSession(sessionId);
+  const session = await getSession(sessionId);
   if (!session) {
     releaseLock();
     res.status(404).json({ error: 'Session not found' });
@@ -124,7 +137,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
   }
 
   const { answer, timedOut, isFollowUp, questionText } = body;
-  const currentSession = getSession(sessionId)!;
+  const currentSession = (await getSession(sessionId))!;
   const totalQuestions = currentSession.totalQuestions || 6;
 
   // Rubric comes directly from the generated question
@@ -210,7 +223,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
       answers.push(newAnswer);
     }
 
-    updateSession(sessionId, {
+    await updateSession(sessionId, {
       questions: updatedQuestions,
       askedQuestions: updatedAsked,
       answers,
@@ -249,7 +262,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
   }
 
   // ─── Normal LLM evaluation path ────────────────────────────────
-  const conversationHistory = getConversationHistory(sessionId);
+  const conversationHistory = await getConversationHistory(sessionId);
   const remainingAfterThis = Math.max(0, totalQuestions - (currentSession.currentQuestionIndex + 1));
 
   const messages = buildEvaluationMessages(
@@ -289,16 +302,16 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
           const parsed = parseInterviewerResponse(fullText, answer, rubric, questionText);
 
           // Append to conversation history
-          appendConversationMessage(sessionId, {
+          await appendConversationMessage(sessionId, {
             role: 'user',
             content: `Question: "${questionText}"\nAnswer: "${answer || '[no answer]'}"`,
           });
-          appendConversationMessage(sessionId, {
+          await appendConversationMessage(sessionId, {
             role: 'assistant',
             content: fullText,
           });
 
-          const freshSession = getSession(sessionId)!;
+          const freshSession = (await getSession(sessionId))!;
           const answers: Answer[] = [...freshSession.answers];
 
           if (isFollowUp) {
@@ -358,7 +371,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
             newFollowUpDepth = freshSession.currentFollowUpDepth + 1;
           }
 
-          updateSession(sessionId, {
+          await updateSession(sessionId, {
             questions: updatedQuestions,
             askedQuestions: updatedAsked,
             answers,
@@ -441,7 +454,7 @@ router.post('/:id/answer', async (req: Request, res: Response): Promise<void> =>
 
 // GET /api/interviews/:id/scorecard
 router.get('/:id/scorecard', async (req: Request, res: Response): Promise<void> => {
-  const session = getSession(req.params.id);
+  const session = await getSession(req.params.id);
   if (!session) {
     res.status(404).json({ error: 'Session not found' });
     return;
@@ -461,8 +474,8 @@ router.get('/:id/scorecard', async (req: Request, res: Response): Promise<void> 
 });
 
 // GET /api/interviews/:id/transcript
-router.get('/:id/transcript', (req: Request, res: Response): void => {
-  const session = getSession(req.params.id);
+router.get('/:id/transcript', async (req: Request, res: Response): Promise<void> => {
+  const session = await getSession(req.params.id);
   if (!session) {
     res.status(404).json({ error: 'Session not found' });
     return;
@@ -485,8 +498,8 @@ router.get('/:id/transcript', (req: Request, res: Response): void => {
 });
 
 // GET /api/interviews/:id/pdf
-router.get('/:id/pdf', (req: Request, res: Response): void => {
-  const session = getSession(req.params.id);
+router.get('/:id/pdf', async (req: Request, res: Response): Promise<void> => {
+  const session = await getSession(req.params.id);
   if (!session) {
     res.status(404).json({ error: 'Session not found' });
     return;
@@ -503,9 +516,9 @@ router.get('/:id/pdf', (req: Request, res: Response): void => {
 });
 
 // POST /api/interviews/:id/retry
-router.post('/:id/retry', (req: Request, res: Response): void => {
+router.post('/:id/retry', async (req: Request, res: Response): Promise<void> => {
   try {
-    const newSession = createRetrySession(req.params.id);
+    const newSession = await createRetrySession(req.params.id);
     res.json({
       id: newSession.id,
       role: newSession.role,
@@ -522,8 +535,8 @@ router.post('/:id/retry', (req: Request, res: Response): void => {
 });
 
 // GET /api/interviews/:id/attempts
-router.get('/:id/attempts', (req: Request, res: Response): void => {
-  const attempts = getAllAttempts(req.params.id);
+router.get('/:id/attempts', async (req: Request, res: Response): Promise<void> => {
+  const attempts = await getAllAttempts(req.params.id);
   if (!attempts.length) {
     res.status(404).json({ error: 'Session not found' });
     return;
